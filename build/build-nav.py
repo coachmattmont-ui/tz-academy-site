@@ -23,21 +23,19 @@ BEGIN, END = "<!--TZ-NAV:BEGIN-->", "<!--TZ-NAV:END-->"
 CSS_BEGIN, CSS_END = "/*TZ-NAV-CSS:BEGIN*/", "/*TZ-NAV-CSS:END*/"
 BOOK = "https://book.trainingzoneutah.com"
 
-# href -> label. Order is the site's own priority, not alphabetical.
+# href -> label. Five-item primary nav: brand + Programs, FAQ, Contact,
+# Log In, and the Free Evaluation button.
 LINKS = [
-    ("/private-training/", "Private Training"),
-    ("/shot-program/", "Shot Program"),
-    ("/academy/", "Academy"),
-    ("/blog/", "Blog"),
+    ("/programs/", "Programs"),
     ("/faq/", "FAQ"),
-    ("/events/", "Events"),
     ("/contact/", "Contact"),
 ]
 
 CSS = f"""{CSS_BEGIN}
 :root{{--tz-nav-h:66px}}
 @media(max-width:720px){{:root{{--tz-nav-h:58px}}}}
-.tz-nav{{--tzn:var(--accent,var(--gold,var(--orange,#4DC9F5)));
+.tz-nav,.tz-nav__panel{{--tzn:var(--accent,var(--gold,var(--orange,#4DC9F5)));}}
+.tz-nav{{
   position:sticky;top:0;z-index:200;height:var(--tz-nav-h);box-sizing:border-box;
   display:flex;align-items:center;gap:26px;padding:0 28px;
   background:rgba(8,10,12,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
@@ -57,7 +55,7 @@ CSS = f"""{CSS_BEGIN}
 .tz-nav__right{{display:flex;align-items:center;gap:14px;flex-shrink:0}}
 .tz-nav__login{{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.62);white-space:nowrap}}
 .tz-nav__login:hover{{color:#fff}}
-.tz-nav__cta{{background:var(--tzn);color:#04222e;font-size:13px;font-weight:800;letter-spacing:.06em;
+.tz-nav__cta{{background:var(--tzn,var(--accent,#4DC9F5));color:#04222e;font-size:13px;font-weight:800;letter-spacing:.06em;
   text-transform:uppercase;padding:11px 18px;border-radius:8px;white-space:nowrap}}
 .tz-nav__cta:hover{{filter:brightness(1.08);color:#04222e}}
 .tz-nav__burger{{display:none;background:none;border:0;padding:8px 2px;cursor:pointer;flex-direction:column;gap:5px}}
@@ -129,7 +127,7 @@ def build_html(current: str) -> str:
 
   <div class="tz-nav__right">
     <a class="tz-nav__login" href="{BOOK}" target="_blank" rel="noopener">Log In</a>
-    <a class="tz-nav__cta" href="/free-session/">Free Evaluation</a>
+    <a class="tz-nav__cta" href="/#free-eval">Free Evaluation</a>
     <button class="tz-nav__burger" aria-label="Open menu" aria-expanded="false" aria-controls="tzNavPanel">
       <span></span><span></span><span></span>
     </button>
@@ -139,7 +137,7 @@ def build_html(current: str) -> str:
 <div class="tz-nav__panel" id="tzNavPanel">
     {panel}
     <a href="{BOOK}" target="_blank" rel="noopener">Log In</a>
-    <a class="tz-nav__cta" href="/free-session/">Free Evaluation</a>
+    <a class="tz-nav__cta" href="/#free-eval">Free Evaluation</a>
 </div>
 {SCRIPT}
 {END}"""
@@ -151,6 +149,7 @@ STRIP = [
     r'[ \t]*<header class="site-head">.*?</header>\n',               # blog header
     r'[ \t]*<nav class="nav"[^>]*>.*?</nav>\n',                      # every other page
     r'[ \t]*<div class="mobile-menu"[^>]*>.*?</div>\n',              # old mobile panels
+    r'[ \t]*<header class="lp-head">.*?</header>\n',                 # shot-camp landing header
     r'[ \t]*<script>\s*\(function\s*\(\)\s*\{\s*var (?:burger|b)\s*=\s*document\.getElementById\(\'nav(?:Burger|Toggle)\'\).*?\}\)\(\);\s*</script>\n',
 ]
 
@@ -179,9 +178,14 @@ def install(path: Path, url_path: str) -> str:
 
 
 def main() -> int:
-    # Landing pages carry a stripped header and footer on purpose: paid traffic
-    # should not be offered seven ways to leave before it converts.
-    EXCLUDE = {"shot-camp/index.html"}
+    # Homepage and Programs carry the approved mockup nav. Every other active
+    # page gets this shared 5-item bar, including the shot-camp landing page.
+    EXCLUDE = {
+        "index.html",
+        "programs/index.html",
+        "private-training/index.html",
+        "shot-program/index.html",
+    }
     pages = sorted(p for p in ROOT.glob("**/*.html")
                    if ".git" not in p.parts
                    and p.relative_to(ROOT).as_posix() not in EXCLUDE)

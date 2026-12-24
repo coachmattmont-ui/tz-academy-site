@@ -87,8 +87,7 @@ HTML = f"""{BEGIN}
 
     <nav class="tz-foot__col" aria-label="Programs">
       <div class="tz-foot__h">Programs</div>
-      <a href="/private-training/">Private Training</a>
-      <a href="/shot-program/">90 Day Shot Program</a>
+      <a href="/programs/">Programs &amp; Pricing</a>
       <a href="/academy/">Academy</a>
       <a href="/academy/soccer/">Soccer Academy</a>
       <a href="/academy/volleyball/">Volleyball Academy</a>
@@ -96,7 +95,7 @@ HTML = f"""{BEGIN}
 
     <nav class="tz-foot__col" aria-label="Visit">
       <div class="tz-foot__h">Visit</div>
-      <a href="/free-session/">Free Evaluation</a>
+      <a href="/#free-eval">Free Evaluation</a>
       <a href="/shot-camp/">Camps &amp; Clinics</a>
       <a href="/events/">Event Space</a>
       <a href="/sponsors/">Sponsorship</a>
@@ -180,9 +179,15 @@ def install(path: Path) -> str:
 
 
 def main() -> int:
-    # Landing pages carry a stripped header and footer on purpose: paid traffic
-    # should not be offered seven ways to leave before it converts.
-    EXCLUDE = {"shot-camp/index.html"}
+    # Homepage and Programs use the approved mockup footer. Shot-camp keeps
+    # its stripped landing footer. Retired program pages are deleted.
+    EXCLUDE = {
+        "index.html",
+        "programs/index.html",
+        "shot-camp/index.html",
+        "private-training/index.html",
+        "shot-program/index.html",
+    }
     pages = sorted(p for p in ROOT.glob("**/*.html")
                    if ".git" not in p.parts
                    and p.relative_to(ROOT).as_posix() not in EXCLUDE)
