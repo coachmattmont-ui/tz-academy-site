@@ -398,8 +398,8 @@
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">Free 15-Minute Evaluation</span>
-      <h2>START WITH A FREE EVALUATION.<br>WE'LL TEXT YOU TO SET IT UP.</h2>
-      <p>Send us a few details or text us, and we'll find a time that works for your athlete.</p>
+      <h2>START WITH A FREE EVALUATION.<br>TEXT US TO SET IT UP.</h2>
+      <p>Send us a few details, and we'll find a time that works for your athlete.</p>
     </div>
 
     <ol class="steps">
@@ -421,7 +421,8 @@
       <div class="form-card">
         <h3>REQUEST YOUR FREE EVALUATION</h3>
         <p class="lead">Four quick fields. We'll text you back to lock in a time.</p>
-        <form id="free-eval-form" action="sms:+13857869324" method="get">
+        <!-- TEMP-SMS-ROUTING: swap +18017351223 back to +13857869324 after Podium transfer -->
+        <form id="free-eval-form" action="sms:+18017351223" method="get">
           <div class="field">
             <label for="pname">Parent Name</label>
             <input id="pname" name="parent_name" type="text" autocomplete="name" placeholder="First and last name" required>
@@ -451,8 +452,9 @@
         <p>Text us and we'll set up your athlete's free evaluation by text. Ask anything about age, skill level, or schedule while you're at it.</p>
         <div class="sms-preview"><span class="lbl">Try something like</span>“Hi! I'd like to set up a free evaluation for my 7th grader.”</div>
         <div class="btn-wrap">
-          <a class="btn btn-outline" href="sms:+13857869324?&amp;body=Hi!%20I%27d%20like%20to%20set%20up%20a%20free%20evaluation%20for%20my%20athlete.">Text Us Now: 385-786-9324</a>
-          <p class="call">On a computer? Call <a href="tel:+13857869324">385-786-9324</a> or use the form.</p>
+          <!-- TEMP-SMS-ROUTING: swap +18017351223 back to +13857869324 after Podium transfer -->
+          <a class="btn btn-outline" href="sms:+18017351223?&amp;body=Hi!%20I%27d%20like%20to%20set%20up%20a%20free%20evaluation%20for%20my%20athlete.">Text Us Now</a>
+          <p class="call">Direct SMS to Coach Matt · Replies same day. On a computer? Use the form.</p>
         </div>
       </div>
     </div>
@@ -546,7 +548,8 @@
   <h2>SEE WHAT YOUR ATHLETE<br>NEEDS TO WORK ON.</h2>
   <p>15 minutes on a Herriman court. Straight feedback. Zero pressure.</p>
   <a class="btn btn-primary btn-lg" href="/#free-eval">Claim Your Free 15-Min Evaluation</a>
-  <div class="micro">5639 Mirabella Dr, Herriman, UT · <a href="sms:+13857869324">Text 385-786-9324</a></div>
+  <!-- TEMP-SMS-ROUTING: swap +18017351223 back to +13857869324 after Podium transfer -->
+  <div class="micro">5639 Mirabella Dr, Herriman, UT · <a href="sms:+18017351223">Text Us</a></div>
 </section>
 
 <!-- FOOTER -->
@@ -615,7 +618,8 @@
     var age=(form.athlete_age.value||'').trim();
     var times=(form.best_times.value||'').trim();
     var body="Hi! I'd like to request a free evaluation.\nParent: "+name+"\nCell: "+cell+"\nAthlete age/grade: "+age+"\nBest days/times: "+times;
-    window.location.href='sms:+13857869324?&body='+encodeURIComponent(body);
+    // TEMP-SMS-ROUTING: swap +18017351223 back to +13857869324 after Podium transfer
+    window.location.href='sms:+18017351223?&body='+encodeURIComponent(body);
   });
 })();
 </script>
