@@ -9,9 +9,9 @@
 /private-training /programs/ 301
 /private-training/ /programs/ 301
 /private-training/* /programs/ 301
-/shot-program /programs/ 301
-/shot-program/ /programs/ 301
-/shot-program/* /programs/ 301
+/shot-program /programs/#player-dev 301
+/shot-program/ /programs/#player-dev 301
+/shot-program/* /programs/#player-dev 301
 
 # Retired free evaluation page -> homepage text-to-book
 /free-session /#free-eval 301
