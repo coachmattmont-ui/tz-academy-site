@@ -185,6 +185,7 @@ def main() -> int:
         "programs/index.html",
         "contact/index.html",
         "faq/index.html",
+        "courts/index.html",
         "private-training/index.html",
         "shot-program/index.html",
     }
