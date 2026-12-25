@@ -457,8 +457,9 @@
   details.qa .a .price-group::before { display: none; }
   details.qa .a .price-h { display: block; margin: 0 0 10px; font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #fff; }
   details.qa .a .price-group ul { gap: 8px; }
-  details.qa .a .price-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px 18px; flex-wrap: wrap; }
-  details.qa .a .price-row .amt { color: #fff; font-weight: 700; white-space: nowrap; }
+  details.qa .a .price-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px 18px; }
+  details.qa .a .price-row > span:first-child { min-width: 0; }
+  details.qa .a .price-row .amt { color: #fff; font-weight: 700; white-space: nowrap; flex: 0 0 auto; }
   details.qa .a .links { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; }
   details.qa .a .links a { font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: 10px 16px; border-radius: 9px; border: 1px solid rgba(77,201,245,.45); }
   details.qa .a .links a:hover { background: rgba(77,201,245,.1); }
@@ -536,7 +537,7 @@
     details.qa .a p, details.qa .a ul li { font-size: 15.5px; }
     details.qa .a .price-group { padding: 12px 12px 10px; }
     details.qa .a .price-h { font-size: 12px; letter-spacing: .1em; }
-    details.qa .a .price-row { gap: 4px 12px; }
+    details.qa .a .price-row { gap: 10px 12px; }
     .closer { padding: 64px 20px 68px; }
     .closer .row { flex-direction: column; align-items: stretch; }
     .closer .btn { width: 100%; }
