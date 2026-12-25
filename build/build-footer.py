@@ -82,7 +82,7 @@ HTML = f"""{BEGIN}
         <a href="tel:+13857869324">385-786-9324</a>
       </address>
       <div class="tz-foot__meta">Open 5am&ndash;12am daily<br>Members have 24/7 gym access</div>
-      <div class="tz-foot__meta">Serving Herriman, South Jordan, Riverton, Bluffdale and the southwest Salt Lake Valley.</div>
+      <div class="tz-foot__meta">Serving Herriman, South Jordan, Riverton, Bluffdale, Draper, Daybreak, Sandy, and West Jordan.</div>
     </div>
 
     <nav class="tz-foot__col" aria-label="Programs">
@@ -108,8 +108,11 @@ HTML = f"""{BEGIN}
     <nav class="tz-foot__col" aria-label="Find us">
       <div class="tz-foot__h">Find Us</div>
       <a href="{GBP}" target="_blank" rel="noopener">Google Business Profile</a>
+      <a href="{IG}" target="_blank" rel="noopener">Instagram</a>
       <a href="{FB}" target="_blank" rel="noopener">Facebook</a>
+      <a href="{YT}" target="_blank" rel="noopener">YouTube</a>
       <a href="{YELP}" target="_blank" rel="noopener">Yelp</a>
+      <a href="https://www.trustpilot.com/review/trainingzoneutah.com" target="_blank" rel="noopener">Trustpilot</a>
     </nav>
   </div>
 
@@ -180,13 +183,12 @@ def install(path: Path) -> str:
 
 def main() -> int:
     # Homepage, Programs, Contact, and FAQ use the approved mockup footer.
-    # Shot-camp keeps its stripped landing footer. Retired pages are deleted.
+    # Retired pages are deleted.
     EXCLUDE = {
         "index.html",
         "programs/index.html",
         "contact/index.html",
         "faq/index.html",
-        "shot-camp/index.html",
         "private-training/index.html",
         "shot-program/index.html",
     }
