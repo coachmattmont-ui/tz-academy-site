@@ -178,11 +178,13 @@ def install(path: Path, url_path: str) -> str:
 
 
 def main() -> int:
-    # Homepage and Programs carry the approved mockup nav. Every other active
-    # page gets this shared 5-item bar, including the shot-camp landing page.
+    # Homepage, Programs, Contact, and FAQ carry the approved mockup nav.
+    # Every other active page gets this shared 5-item bar, including shot-camp.
     EXCLUDE = {
         "index.html",
         "programs/index.html",
+        "contact/index.html",
+        "faq/index.html",
         "private-training/index.html",
         "shot-program/index.html",
     }

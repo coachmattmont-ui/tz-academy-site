@@ -2,7 +2,8 @@
 # [source] [destination] [status]
 #
 # Workers Static Assets serves a matching file before these rules, so the
-# retired private-training/ and shot-program/ directories must stay deleted.
+# retired private-training/, shot-program/, and free-session/ directories
+# must stay deleted.
 
 # Retired program pages -> /programs/
 /private-training /programs/ 301
@@ -11,6 +12,11 @@
 /shot-program /programs/ 301
 /shot-program/ /programs/ 301
 /shot-program/* /programs/ 301
+
+# Retired free evaluation page -> homepage text-to-book
+/free-session /#free-eval 301
+/free-session/ /#free-eval 301
+/free-session/* /#free-eval 301
 
 # Old academy-subdomain paths -> new /academy locations (fires on any host this worker serves)
 /soccer/* /academy/soccer/:splat 301

@@ -179,11 +179,13 @@ def install(path: Path) -> str:
 
 
 def main() -> int:
-    # Homepage and Programs use the approved mockup footer. Shot-camp keeps
-    # its stripped landing footer. Retired program pages are deleted.
+    # Homepage, Programs, Contact, and FAQ use the approved mockup footer.
+    # Shot-camp keeps its stripped landing footer. Retired pages are deleted.
     EXCLUDE = {
         "index.html",
         "programs/index.html",
+        "contact/index.html",
+        "faq/index.html",
         "shot-camp/index.html",
         "private-training/index.html",
         "shot-program/index.html",
