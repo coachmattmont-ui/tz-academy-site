@@ -111,7 +111,7 @@ def main() -> int:
     payload = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        "url": "https://trainingzoneutah.com/faq/",
+        "url": "https://www.trainingzoneutah.com/faq/",
         "name": "Training Zone — Frequently Asked Questions",
         "mainEntity": entities,
     }

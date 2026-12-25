@@ -156,7 +156,7 @@
         }
       ],
       testimonial: null,
-      comingSoonMessage: 'Launching October 2026. Be one of our founding athletes.',
+      comingSoonMessage: 'The Soccer Academy is open and enrolling now.',
       faq: [
         {
           q: 'What actually happens at the academy?',
@@ -167,8 +167,8 @@
           a: "Your athlete takes some classes on campus and some online through your district. Most families keep core classes on campus and move electives online. We'll walk you through the counselor conversation on your call."
         },
         {
-          q: 'When does soccer actually start?',
-          a: "October 2026. We're enrolling our first cohort now. Founding athletes lock in launch pricing and get first pick of training slots."
+          q: 'Is the Soccer Academy open now?',
+          a: "Yes. The Soccer Academy is open and enrolling now. Cohorts are capped at 25 athletes."
         },
         {
           q: 'Why does High School cost more?',
@@ -234,7 +234,7 @@
         }
       ],
       testimonial: null,
-      comingSoonMessage: 'Launching October 2026. Be one of our founding athletes.',
+      comingSoonMessage: 'The Volleyball Academy is open and enrolling now.',
       faq: [
         {
           q: 'What actually happens at the academy?',
@@ -245,8 +245,8 @@
           a: "Your athlete takes some classes on campus and some online through your district. Most families keep core classes on campus and move electives online. We'll walk you through the counselor conversation on your call."
         },
         {
-          q: 'When does volleyball actually start?',
-          a: "October 2026. We're enrolling our first cohort now. Founding athletes lock in launch pricing and get first pick of training slots."
+          q: 'Is the Volleyball Academy open now?',
+          a: "Yes. The Volleyball Academy is open and enrolling now. Cohorts are capped at 25 athletes."
         },
         {
           q: 'Why does High School cost more?',

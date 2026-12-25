@@ -26,14 +26,15 @@ SPORTS = {
         "url_path": "/soccer/",
         "out": "academy/soccer/index.html",
         "asset_prefix": "../",
-        "title": "TZ Academy — Soccer | Herriman, Utah · Launching October 2026",
-        "description": "Hybrid-school soccer academy in Herriman, Utah, launching October 2026. Led by former D1 player Nik Kizerian. 25 seats per cohort. Reserve yours now.",
+        "title": "TZ Academy Soccer | Herriman, Utah",
+        "description": "Hybrid-school soccer academy in Herriman, Utah. Led by former D1 player Nik Kizerian. 25 seats per cohort. Now enrolling.",
         "hero_eyebrow": "SOCCER ACADEMY",
         "hero_accent": "SOCCER.",
+        "hero_h1": 'SOCCER ACADEMY.<br />TRAIN LIKE A <span class="hero__title-accent">PRO.</span>',
         "og_image": "/images/og/soccer.jpg",
         "is_basketball": False,
-        "launch_headline": "The Soccer Academy launches September.",
-        "launch_body": "<strong>Nik Kizerian</strong>, former D1 college player, will be one of our featured Soccer Trainers. The Academy model — hybrid school, four-pillar training, capped at 25 athletes — comes to soccer this fall.",
+        "launch_headline": "The Soccer Academy is open.",
+        "launch_body": "<strong>Nik Kizerian</strong>, former D1 college player, is one of our featured Soccer Trainers. The Academy model — hybrid school, four-pillar training, capped at 25 athletes — is open and enrolling now.",
         "coach_hero_image": "Nik-College.webp",
         "coach_hero_image_dir": "coaches",
         "coach_hero_alt": "Nik Kizerian playing college soccer",
@@ -49,14 +50,15 @@ SPORTS = {
         "url_path": "/volleyball/",
         "out": "academy/volleyball/index.html",
         "asset_prefix": "../",
-        "title": "TZ Academy — Volleyball | Herriman, Utah · Launching October 2026",
-        "description": "Hybrid-school volleyball academy in Herriman, Utah, launching October 2026. Led by former D1 player Jessica Finai. 25 seats per cohort. Reserve yours now.",
+        "title": "TZ Academy Volleyball | Herriman, Utah",
+        "description": "Hybrid-school volleyball academy in Herriman, Utah. Led by former D1 player Jessica Finai. 25 seats per cohort. Now enrolling.",
         "hero_eyebrow": "VOLLEYBALL ACADEMY",
         "hero_accent": "VOLLEYBALL.",
+        "hero_h1": 'VOLLEYBALL ACADEMY.<br />TRAIN LIKE A <span class="hero__title-accent">PRO.</span>',
         "og_image": "/images/og/volleyball.jpg",
         "is_basketball": False,
-        "launch_headline": "The Volleyball Academy launches September.",
-        "launch_body": "<strong>Jessica Finai</strong>, former D1 college player and high school coach, will be leading the Volleyball Academy. The Academy model — hybrid school, four-pillar training, capped at 25 athletes — comes to volleyball this fall.",
+        "launch_headline": "The Volleyball Academy is open.",
+        "launch_body": "<strong>Jessica Finai</strong>, former D1 college player and high school coach, leads the Volleyball Academy. The Academy model — hybrid school, four-pillar training, capped at 25 athletes — is open and enrolling now.",
         "coach_hero_image": "Jessica.webp",
         "coach_hero_image_dir": "coaches",
         "coach_hero_alt": "Jessica Finai mid-block at the net",
@@ -148,11 +150,11 @@ def build_launch_section(cfg, asset):
         for fn, alt in cfg["training_photos"]
     ])
     return f"""
-    <!-- LAUNCH SECTION (soccer/volleyball) — actively selling for September -->
+    <!-- LAUNCH SECTION (soccer/volleyball) — open and enrolling -->
     <section class="section section--elevated" id="launch">
       <div class="launch">
         <div class="launch__intro">
-          <p class="eyebrow">Launching October 2026</p>
+          <p class="eyebrow">Now enrolling</p>
           <h2 class="section__title">{cfg['launch_headline']}</h2>
           <p class="launch__body">{cfg['launch_body']}</p>
         </div>
@@ -163,7 +165,7 @@ def build_launch_section(cfg, asset):
 
       <div class="launch__urgency">
         <p class="launch__urgency-line">We have 25 seats. <strong>We're filling them now.</strong></p>
-        <p class="launch__urgency-sub">If you wait until September, you'll be on a waitlist for 2027.</p>
+        <p class="launch__urgency-sub">Cohorts stay capped at 25 athletes, so seats go as families enroll.</p>
         <div class="launch__ctas">
           <a href="#book-a-call" class="btn btn--primary">Book a Call</a>
           <a href="/" class="btn btn--secondary">See how the Academy works →</a>
@@ -191,8 +193,8 @@ def build_page(sport_key, cfg):
   <meta property="og:title" content="{cfg['title']}" />
   <meta property="og:description" content="{cfg['description']}" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://trainingzoneutah.com/academy{cfg['url_path']}" />
-  <meta property="og:image" content="https://trainingzoneutah.com/academy{cfg['og_image']}" />
+  <meta property="og:url" content="https://www.trainingzoneutah.com/academy{cfg['url_path']}" />
+  <meta property="og:image" content="https://www.trainingzoneutah.com/academy{cfg['og_image']}" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="icon" type="image/svg+xml" href="{asset}images/logos/TZ_Logomark_White.svg" />
@@ -225,16 +227,16 @@ def build_page(sport_key, cfg):
       <div class="hero__grid">
         <div class="hero__copy">
           <p class="eyebrow">{cfg['hero_eyebrow']}</p>
-          <h1 class="hero__title">TRAIN LIKE A <span class="hero__title-accent">PRO.</span><br />STILL BE A KID.</h1>
+          <h1 class="hero__title">{cfg.get('hero_h1', 'TRAIN LIKE A <span class="hero__title-accent">PRO.</span><br />STILL BE A KID.')}</h1>
           <p class="hero__sub"><span class="hero__sub-hl">A new approach to train young athletes</span> — Daily individual coaching, film study, live read work, mental performance, strength training, all in one program, <span class="hero__sub-hl">AND... time to be a kid still.</span></p>
           <div class="hero__ctas">
             <a href="#book-a-call" class="btn btn--primary">Book a Call</a>
             <a href="#model" class="btn btn--secondary">How It Works</a>
           </div>
           <div class="hero__stats">
-            <div class="stat" id="countdown-stat" data-countdown-target="2026-09-01T00:00:00-06:00">
-              <div class="stat__num" id="countdown-num">—</div>
-              <div class="stat__label" id="countdown-label">Days to Year 2</div>
+            <div class="stat">
+              <div class="stat__num">NOW</div>
+              <div class="stat__label">Enrolling</div>
             </div>
             <div class="stat">
               <div class="stat__num">25</div>
@@ -249,7 +251,7 @@ def build_page(sport_key, cfg):
         <div class="hero__media">
           <img
             src="{asset}images/hero/academy-year-two.webp"
-            alt="TZ Academy athletes — soccer, basketball, baseball, and volleyball players in action with sport-color glow effects. Tagline: Academy Year 2 Starts 9.01."
+            alt="TZ Academy athletes — soccer, basketball, and volleyball players training in Herriman, Utah."
             class="hero__image"
             width="2400"
             height="1500"
