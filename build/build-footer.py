@@ -98,6 +98,7 @@ HTML = f"""{BEGIN}
       <a href="/#free-eval">Free Evaluation</a>
       <a href="/shot-camp/">Camps &amp; Clinics</a>
       <a href="/events/">Event Space</a>
+      <a href="/courts/">Courts &amp; Gym Access</a>
       <a href="/sponsors/">Sponsorship</a>
       <a href="/contact/">Contact &amp; Directions</a>
       <a href="/faq/">FAQ</a>
@@ -189,6 +190,7 @@ def main() -> int:
         "programs/index.html",
         "contact/index.html",
         "faq/index.html",
+        "courts/index.html",
         "private-training/index.html",
         "shot-program/index.html",
     }
