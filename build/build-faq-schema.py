@@ -29,21 +29,61 @@ END_MARK = "<!--FAQ_JSONLD:END-->"
 
 def strip_tags(fragment: str) -> str:
     """Flatten inner HTML to the plain text a reader sees."""
-    text = re.sub(r"<br\s*/?>", " ", fragment)
+    text = re.sub(r"<!--.*?-->", "", fragment, flags=re.S)
+    text = re.sub(r"<br\s*/?>", " ", text)
     text = re.sub(r"</p>\s*<p[^>]*>", " ", text)
+    text = re.sub(r"</li>", " ", text)
+    text = re.sub(r"</a>\s*<a", "</a> <a", text)
     text = re.sub(r"<[^>]+>", "", text)
     text = html.unescape(text)
     return re.sub(r"\s+", " ", text).strip()
 
 
-def main() -> int:
-    src = FAQ.read_text(encoding="utf-8")
+def extract_div_inner(src: str, open_tag: str, start: int) -> tuple[str, int]:
+    """Return inner HTML of a nested <div> that begins at start, plus the end index."""
+    i = start + len(open_tag)
+    depth = 1
+    while i < len(src) and depth:
+        next_open = src.find("<div", i)
+        next_close = src.find("</div>", i)
+        if next_close == -1:
+            raise ValueError("unclosed <div class=\"a\">")
+        if next_open != -1 and next_open < next_close:
+            depth += 1
+            i = next_open + 4
+        else:
+            depth -= 1
+            if depth == 0:
+                return src[start + len(open_tag) : next_close], next_close + len("</div>")
+            i = next_close + len("</div>")
+    raise ValueError("unclosed <div class=\"a\">")
 
-    pairs = re.findall(
+
+def extract_pairs(src: str) -> list[tuple[str, str]]:
+    """Read visible Q&A from either the legacy h3 markup or the accordion markup."""
+    legacy = re.findall(
         r'<h3 class="q">(.*?)</h3>\s*<div class="a">(.*?)</div>',
         src,
         flags=re.S,
     )
+    if legacy:
+        return legacy
+
+    pairs: list[tuple[str, str]] = []
+    for match in re.finditer(r'<span class="q">(.*?)</span>', src, flags=re.S):
+        open_tag = '<div class="a">'
+        a_start = src.find(open_tag, match.end())
+        if a_start == -1:
+            continue
+        inner, _ = extract_div_inner(src, open_tag, a_start)
+        pairs.append((match.group(1), inner))
+    return pairs
+
+
+def main() -> int:
+    src = FAQ.read_text(encoding="utf-8")
+
+    pairs = extract_pairs(src)
     if not pairs:
         print("ERROR: no Q&A pairs found — did the markup change?", file=sys.stderr)
         return 1
