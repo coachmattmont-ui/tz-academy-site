@@ -96,6 +96,7 @@ article{font-size:18px;line-height:1.68;color:var(--fg-2)}
 article > p{margin:0 0 20px;text-wrap:pretty}
 .lede{font-size:21px;line-height:1.55;color:var(--fg);font-weight:500}
 article h2{font-family:var(--cond);font-weight:800;font-size:34px;line-height:1.05;text-transform:uppercase;margin:40px 0 14px;color:var(--fg)}
+article h3{font-family:var(--cond);font-weight:800;font-size:26px;line-height:1.1;text-transform:uppercase;margin:28px 0 10px;color:var(--fg)}
 article ul{margin:0 0 20px;padding-left:22px}
 article li{margin-bottom:8px}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line);margin:34px 0;border-top:3px solid var(--orange)}
