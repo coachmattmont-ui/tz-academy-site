@@ -188,3 +188,120 @@ blockquote cite{font-family:var(--mono);font-size:11px;color:var(--muted-2);font
 }
 
 figure img{width:100%;height:auto}
+
+/* Youth camps parent guide — Apple HIG reading layout.
+   Scoped to .post-camps so other posts keep the shared article rhythm. */
+body.post-camps{overflow-x:hidden}
+.post-camps .post-hero h1{
+  max-width:16ch;
+  margin:0 0 8px;
+  padding:0
+}
+.post-camps .post-subhead{
+  font-family:var(--cond);
+  font-weight:700;
+  font-size:clamp(20px,2.4vw,28px);
+  line-height:1.2;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+  color:var(--fg-2);
+  margin:0 0 16px;
+  padding:0;
+  max-width:32ch
+}
+.post-camps .post-hero__in{padding:48px 24px 32px}
+.post-camps .crumb{margin-bottom:16px}
+.post-camps .byline{padding-top:16px}
+.post-camps .post-body{
+  padding:48px 24px 48px;
+  gap:48px
+}
+.post-camps article{
+  max-width:720px;
+  font-size:18px;
+  line-height:1.65
+}
+.post-camps article > p{
+  margin:0 0 16px;
+  line-height:1.65
+}
+.post-camps .lede{
+  font-size:20px;
+  line-height:1.65;
+  font-weight:500
+}
+.post-camps article h2{
+  margin:48px 0 12px;
+  padding:0
+}
+.post-camps article > h2:first-of-type{margin-top:32px}
+.post-camps article h3{
+  margin:32px 0 8px;
+  padding:0;
+  padding-bottom:0
+}
+.post-camps article ul{
+  margin:0 0 16px;
+  padding-left:24px
+}
+.post-camps article li{margin-bottom:8px}
+.post-camps article li:last-child{margin-bottom:0}
+.post-camps .stats{margin:32px 0}
+.post-camps .callout{
+  margin:48px 0 0;
+  padding:24px;
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-left:4px solid var(--cat-parent)
+}
+.post-camps .callout h2{
+  margin:0 0 12px;
+  padding:0;
+  font-size:24px;
+  line-height:1.15
+}
+.post-camps .callout p{
+  margin:0;
+  line-height:1.65;
+  color:var(--fg-2)
+}
+.post-camps .endcap{
+  margin:48px 0 0;
+  padding:32px
+}
+.post-camps .endcap h2{
+  margin:0 0 8px;
+  padding:0
+}
+.post-camps .endcap p{margin:0;line-height:1.65}
+.post-camps .cta-pair{margin-top:24px;gap:12px}
+.post-camps .cta-note{margin-top:16px}
+.post-camps .side{gap:24px}
+.post-camps .side__box{padding:24px}
+.post-camps .side__head{margin-bottom:12px}
+
+@media (max-width:860px){
+  .post-camps .post-body{gap:32px;padding:32px 24px 48px}
+}
+@media (max-width:620px){
+  .post-camps .post-hero__in,
+  .post-camps .post-body{padding-left:24px;padding-right:24px}
+  .post-camps .post-hero h1{font-size:clamp(32px,9vw,48px);max-width:none}
+  .post-camps .post-subhead{font-size:20px;max-width:none}
+  .post-camps article h2{font-size:28px;margin-top:32px}
+  .post-camps article h3{font-size:22px;margin-top:24px}
+  .post-camps .callout{padding:16px;margin-top:32px}
+  .post-camps .callout h2{margin-top:0;font-size:22px}
+  .post-camps .endcap{padding:24px;margin-top:32px}
+  .post-camps .endcap h2{margin-top:0;font-size:28px}
+  .post-camps .cta-pair a{
+    width:100%;
+    text-align:center;
+    white-space:normal;
+    padding:16px 24px
+  }
+}
+@media (max-width:390px){
+  .post-camps .post-hero__in,
+  .post-camps .post-body{padding-left:24px;padding-right:24px}
+}
