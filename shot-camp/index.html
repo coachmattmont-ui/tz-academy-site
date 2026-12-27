@@ -4,18 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Youth Basketball Shooting Camp | Herriman &amp; Riverton, UT</title>
-<meta name="description" content="Monthly 3-day youth basketball shooting camp in Herriman, serving Riverton &amp; South Jordan (grades 7–12). Film breakdown + 30 days coaching &amp; gym access.">
+<meta name="description" content="Monthly 3-Day Shot Camp in Herriman, serving Riverton &amp; South Jordan. Three 90-minute shooting sessions for grades 7–12, limited to 10 athletes. Starting at $497.">
 <link rel="canonical" href="https://www.trainingzoneutah.com/shot-camp/" />
+<link rel="icon" type="image/png" href="/logo.png" />
 
 <meta property="og:title" content="Youth Basketball Shooting Camp | Herriman &amp; Riverton, UT" />
-<meta property="og:description" content="Monthly 3-day youth basketball shooting camp in Herriman, serving Riverton &amp; South Jordan (grades 7–12). Film breakdown + 30 days coaching &amp; gym access." />
+<meta property="og:description" content="Monthly 3-Day Shot Camp in Herriman, serving Riverton &amp; South Jordan. Three 90-minute shooting sessions for grades 7–12, limited to 10 athletes. Starting at $497." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://www.trainingzoneutah.com/shot-camp/" />
 <meta property="og:image" content="https://www.trainingzoneutah.com/shot-camp/og-shot-camp.jpg" />
 <meta property="og:locale" content="en_US" />
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Youth Basketball Shooting Camp | Herriman &amp; Riverton, UT">
-<meta name="twitter:description" content="Monthly 3-day youth basketball shooting camp in Herriman, serving Riverton &amp; South Jordan (grades 7–12). Film breakdown + 30 days coaching &amp; gym access.">
+<meta name="twitter:description" content="Monthly 3-Day Shot Camp in Herriman, serving Riverton &amp; South Jordan. Three 90-minute shooting sessions for grades 7–12, limited to 10 athletes. Starting at $497.">
 <meta name="twitter:image" content="https://www.trainingzoneutah.com/shot-camp/og-shot-camp.jpg">
 
 <script type="application/ld+json">
@@ -23,52 +24,38 @@
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Training Zone 3-Day Shot Camp",
-  "description": "Monthly 3-day shooting camp in Herriman, Utah for players in grades 7–12. Film breakdown, a custom shooting program, hands-on coaching, plus 30 days of virtual coaching and gym access afterwards. Text us for upcoming dates.",
+  "description": "Monthly shooting camp in Herriman, Utah for competitive players in grades 7–12. Three 90-minute sessions, limited to 10 athletes. Individual shot evaluation, a personalized shooting development plan, and 30 days of gym access. Contact us for upcoming dates.",
   "url": "https://www.trainingzoneutah.com/shot-camp/",
   "image": "https://www.trainingzoneutah.com/shot-camp/og-shot-camp.jpg",
   "provider": {
     "@id": "https://www.trainingzoneutah.com/#business"
   },
   "areaServed": [
-    {
-      "@type": "City",
-      "name": "Herriman"
-    },
-    {
-      "@type": "City",
-      "name": "South Jordan"
-    },
-    {
-      "@type": "City",
-      "name": "Riverton"
-    },
-    {
-      "@type": "City",
-      "name": "Bluffdale"
-    },
-    {
-      "@type": "City",
-      "name": "Draper"
-    },
-    {
-      "@type": "City",
-      "name": "Daybreak"
-    },
-    {
-      "@type": "City",
-      "name": "Sandy"
-    },
-    {
-      "@type": "City",
-      "name": "West Jordan"
-    }
+    { "@type": "City", "name": "Herriman" },
+    { "@type": "City", "name": "South Jordan" },
+    { "@type": "City", "name": "Riverton" },
+    { "@type": "City", "name": "Bluffdale" },
+    { "@type": "City", "name": "Draper" },
+    { "@type": "City", "name": "Daybreak" },
+    { "@type": "City", "name": "Sandy" },
+    { "@type": "City", "name": "West Jordan" }
   ],
-  "offers": {
-    "@type": "Offer",
-    "price": "497",
-    "priceCurrency": "USD",
-    "url": "https://www.trainingzoneutah.com/shot-camp/"
-  }
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "3-Day Shot Camp",
+      "price": "497",
+      "priceCurrency": "USD",
+      "url": "https://www.trainingzoneutah.com/shot-camp/"
+    },
+    {
+      "@type": "Offer",
+      "name": "Shooting Accelerator",
+      "price": "747",
+      "priceCurrency": "USD",
+      "url": "https://www.trainingzoneutah.com/shot-camp/"
+    }
+  ]
 }
 </script>
 
@@ -81,122 +68,154 @@
     --bg: #04181f; --surface-2: #081f27; --accent: #4DC9F5; --accent-hover: #2FB6E8;
     --ink: #04222e; --text: #eef6f8; --dim: #9fb6bc; --mid: #c7d9de; --muted: #6c8890;
     --line: rgba(77,201,245,0.14);
+    --paper: #ffffff; --paper-2: #f3f6f7; --letter: #1b3138; --letter-strong: #0d2229;
+    --wide: 1120px; --letter-w: 720px;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; scroll-padding-top: calc(var(--tz-nav-h, 66px) + 16px); }
   body { background: var(--bg); color: var(--text); font-family: 'Archivo', system-ui, sans-serif; overflow-x: hidden; }
+  img { max-width: 100%; height: auto; display: block; }
   a { color: var(--accent); text-decoration: none; transition: color .15s, background .15s, border-color .15s; }
   a:hover { color: var(--accent-hover); }
   h1, h2, h3 { font-family: 'Bebas Neue', sans-serif; font-weight: 400; }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+  .skip { position: absolute; left: -999px; top: 8px; background: var(--accent); color: var(--ink); padding: 8px 12px; z-index: 300; }
+  .skip:focus { left: 8px; }
+  .wide { max-width: var(--wide); margin: 0 auto; padding: 0 28px; }
+  .letter { max-width: var(--letter-w); margin: 0 auto; padding: 0 28px; }
   .eyebrow { font-size: 13px; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); }
 
-  /* Landing page: logo only. No nav — paid traffic shouldn't be offered seven exits. */
-  .lp-head { display: flex; align-items: center; justify-content: space-between; gap: 16px;
-    padding: 18px 28px; border-bottom: 1px solid var(--line); }
-  .lp-brand { display: flex; align-items: center; gap: 11px; color: var(--text); }
-  .lp-mark { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px;
-    border: 2px solid var(--accent); border-radius: 8px; font-family: 'Bebas Neue', sans-serif; font-size: 20px; color: var(--accent); }
-  .lp-word { font-family: 'Bebas Neue', sans-serif; font-size: 20px; letter-spacing: .14em; }
-  .lp-head .ph { font-size: 14px; font-weight: 700; color: var(--dim); white-space: nowrap; }
-
-  .btn { display: inline-block; text-align: center; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; border-radius: 10px; border: 1px solid transparent; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; text-align: center; font-family: inherit; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; border-radius: 10px; border: 1px solid transparent; cursor: pointer; min-height: 48px; }
+  .btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
   .btn-primary { background: var(--accent); color: var(--ink); }
   .btn-primary:hover { background: var(--accent-hover); color: var(--ink); }
   .btn-ghost { background: rgba(238,246,248,.06); border-color: rgba(238,246,248,.22); color: var(--text); }
   .btn-ghost:hover { background: rgba(238,246,248,.12); color: var(--text); }
-  .btn-lg { font-size: 17px; padding: 19px 40px; }
-  .btn-md { font-size: 14px; padding: 15px 28px; }
+  .btn-lg { font-size: 16px; padding: 16px 28px; }
+  .btn-md { font-size: 14px; padding: 14px 22px; }
 
-  .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
-  .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
-  .hero .scrim { position: absolute; inset: 0; background: linear-gradient(to top, rgba(4,24,31,.97) 10%, rgba(4,24,31,.80) 48%, rgba(4,24,31,.52)); }
-  .hero .in { position: relative; max-width: 1080px; margin: 0 auto; padding: 66px 28px 52px; }
-  .hero h1 { margin-top: 14px; font-size: clamp(46px, 7.4vw, 88px); line-height: .9; color: #fff; }
-  .hero h1 .accent { color: var(--accent); }
-  .hero .sub { margin-top: 18px; max-width: 600px; font-size: 18px; line-height: 1.6; color: var(--mid); }
-  .hero .local { margin-top: 10px; max-width: 600px; font-size: 15px; line-height: 1.5; color: var(--dim); }
+  .hero { position: relative; overflow: hidden; background: #04181f; }
+  .hero img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 28%; }
+  .hero .scrim { position: absolute; inset: 0; background: linear-gradient(to top, rgba(4,24,31,.97) 8%, rgba(4,24,31,.78) 52%, rgba(4,24,31,.55)); }
+  .hero .in { position: relative; max-width: var(--wide); margin: 0 auto; padding: 72px 28px 64px; }
+  .hero h1 { margin-top: 16px; font-size: clamp(36px, 4.6vw, 56px); line-height: .96; color: #fff; max-width: 22ch; }
+  .hero h1 .accent { display: block; color: var(--accent); margin-top: 8px; }
+  .hero .sub { margin-top: 20px; max-width: 640px; font-size: 19px; line-height: 1.65; color: var(--mid); }
+  .hero .meta { margin-top: 16px; font-size: 15px; font-weight: 700; letter-spacing: .04em; color: #d7e7eb; }
+  .hero .price { margin-top: 8px; font-size: 18px; font-weight: 700; color: #fff; }
+  .hero .dates { margin-top: 8px; font-size: 15px; color: var(--dim); }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; align-items: center; }
 
-  .keys { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--line); margin-top: 34px; border-top: 3px solid var(--accent); }
-  .keys > div { background: rgba(8,31,39,.92); padding: 20px 20px; }
-  .keys b { display: block; font-family: 'Bebas Neue', sans-serif; font-size: 32px; line-height: 1; color: var(--accent); }
-  .keys span { display: block; margin-top: 5px; font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); }
+  .proof-strip { background: var(--paper); color: var(--letter); padding: 36px 0; }
+  .proof-strip blockquote { max-width: var(--letter-w); margin: 0 auto; padding: 0 28px; }
+  .proof-strip p { font-family: 'Bebas Neue', sans-serif; font-size: clamp(26px, 3.4vw, 34px); line-height: 1.12; color: var(--letter-strong); }
+  .proof-strip cite { display: block; margin-top: 10px; font-size: 13px; font-style: normal; letter-spacing: .14em; text-transform: uppercase; color: #4d676f; }
 
-  .cta-row { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 30px; align-items: center; }
-  .cta-note { font-size: 13.5px; color: var(--dim); }
+  .sec { padding: 80px 0; }
+  .sec-light { background: var(--paper); color: var(--letter); }
+  .sec-gray { background: var(--paper-2); color: var(--letter); }
+  .sec-dark { background: var(--bg); color: var(--text); }
+  .sec h2 { font-size: clamp(30px, 3.2vw, 36px); line-height: 1.05; }
+  .sec-light h2, .sec-gray h2 { color: var(--letter-strong); }
+  .sec-dark h2 { color: #fff; }
+  .letter p, .copy p { margin-top: 16px; font-size: 19.5px; line-height: 1.65; }
+  .sec-light p, .sec-gray p, .letter p { color: var(--letter); }
+  .letter p:first-of-type, .copy h2 + p { margin-top: 16px; }
+  .letter strong, .copy strong { color: var(--letter-strong); font-weight: 800; }
+  .sec-dark .letter p, .sec-dark .copy p { color: var(--mid); }
+  .sec-dark .letter strong, .sec-dark .copy strong { color: #fff; }
 
-  .sec { padding: 58px 0 0; }
-  .sec h2 { font-size: clamp(32px, 4.6vw, 50px); line-height: 1; color: #fff; }
-  .sec .lead { margin-top: 15px; max-width: 640px; font-size: 17px; line-height: 1.7; color: #b8ccd2; }
+  .needs { display: grid; grid-template-columns: 1.05fr .95fr; gap: 40px; align-items: center; }
+  .callouts { display: grid; gap: 12px; margin-top: 24px; }
+  .callout { background: var(--paper-2); border-left: 4px solid var(--accent); padding: 16px 18px; }
+  .callout b { display: block; font-family: 'Bebas Neue', sans-serif; font-size: 24px; letter-spacing: .04em; color: var(--letter-strong); }
+  .callout span { display: block; margin-top: 4px; font-size: 16px; line-height: 1.5; color: #3d565e; }
+  .photo { border-radius: 16px; overflow: hidden; background: #d9e3e6; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; }
 
-  .days { display: flex; flex-direction: column; gap: 1px; background: var(--line); margin-top: 26px; }
-  .days > div { background: var(--surface-2); padding: 22px 24px; display: flex; gap: 20px; align-items: baseline; flex-wrap: wrap; }
-  .days dt { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: .06em; color: var(--accent); width: 130px; flex-shrink: 0; }
-  .days dd { margin: 0; font-size: 16px; line-height: 1.6; color: #c3d6db; flex: 1; min-width: 240px; }
+  .no-break { text-align: left; }
+  .no-break .no { display: block; margin: 8px 0 20px; font-family: 'Bebas Neue', sans-serif; font-size: clamp(72px, 12vw, 120px); line-height: .85; color: var(--accent); }
+  .no-break .letter { max-width: var(--letter-w); }
 
-  .gets { margin-top: 26px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 18px; padding: 30px 28px; }
-  .gets ul { list-style: none; display: flex; flex-direction: column; gap: 13px; }
-  .gets li { display: flex; gap: 13px; font-size: 16px; line-height: 1.6; color: #c3d6db; }
-  .gets li .m { color: var(--accent); font-weight: 800; flex-shrink: 0; }
-  .gets .after { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 14.5px; line-height: 1.65; color: var(--dim); }
+  .steps { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 28px; }
+  .step { background: var(--paper-2); border-radius: 16px; padding: 24px 22px; }
+  .step .n { font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #1a7ea3; }
+  .step h3 { margin-top: 6px; font-size: 30px; line-height: 1; color: var(--letter-strong); }
+  .step p { margin-top: 10px; font-size: 17px; line-height: 1.6; color: var(--letter); }
 
-  blockquote { margin: 34px 0 0; padding: 0 0 0 22px; border-left: 4px solid var(--accent); }
-  blockquote p { font-family: 'Bebas Neue', sans-serif; font-size: 30px; line-height: 1.15; color: #fff; }
-  blockquote cite { display: block; margin-top: 9px; font-size: 12px; font-style: normal; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .sessions { display: flex; flex-direction: column; gap: 28px; margin-top: 32px; }
+  .session { display: grid; grid-template-columns: .9fr 1.1fr; gap: 28px; align-items: center; background: #fff; border-radius: 18px; overflow: hidden; }
+  .session:nth-child(even) { grid-template-columns: 1.1fr .9fr; }
+  .session:nth-child(even) .photo { order: 2; }
+  .session .photo { min-height: 240px; border-radius: 0; }
+  .session .txt { padding: 28px 28px 28px 8px; }
+  .session:nth-child(even) .txt { padding: 28px 8px 28px 28px; }
+  .session h3 { font-size: 28px; line-height: 1.05; color: var(--letter-strong); }
+  .session p { margin-top: 12px; font-size: 18px; line-height: 1.65; }
 
-  .slot { margin-top: 26px; border: 1px dashed rgba(77,201,245,.4); border-radius: 16px; background: rgba(77,201,245,.04);
-    padding: 30px 26px; text-align: center; font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: rgba(77,201,245,.6); }
+  .after-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: start; }
 
-  .reg { margin-top: 30px; background: linear-gradient(180deg, #0d3040, #0a2733); border: 1px solid rgba(77,201,245,.5); border-radius: 20px; padding: 38px 32px; }
-  .reg h2 { font-size: clamp(32px, 5vw, 46px); line-height: 1; color: #fff; }
-  .reg p { margin-top: 13px; max-width: 560px; font-size: 16px; line-height: 1.65; color: #b8ccd2; }
-  .reg .req { margin-top: 18px; font-size: 14px; line-height: 1.6; color: var(--dim); }
-
-  .jr { margin-top: 26px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 16px; padding: 26px 26px; }
-  .jr h3 { font-size: 25px; line-height: 1.05; color: #fff; }
-  .jr p { margin-top: 9px; font-size: 15.5px; line-height: 1.65; color: #b8ccd2; }
-
-  .lp-foot { margin-top: 58px; padding: 34px 28px 40px; border-top: 1px solid var(--line); text-align: center;
-    font-size: 13.5px; line-height: 1.75; color: var(--muted); }
-  .lp-foot a { color: var(--dim); }
-  .lp-foot a:hover { color: var(--accent); }
-
-  .vid { position: relative; margin-top: 26px; padding-top: 56.25%; border-radius: 16px;
-    overflow: hidden; border: 1px solid var(--line); background: #061f28; }
-  .vid iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .vid { position: relative; margin-top: 28px; border-radius: 16px; overflow: hidden; background: #061f28; aspect-ratio: 16 / 9; }
+  .vid iframe, .vid-play, .vid-play img { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .vid-play { padding: 0; cursor: pointer; background: #061f28; }
+  .vid-play img { object-fit: cover; }
+  .vid-play .play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 72px; height: 72px; border-radius: 50%; background: var(--accent); color: var(--ink); display: flex; align-items: center; justify-content: center; font-size: 28px; box-shadow: 0 10px 30px rgba(0,0,0,.28); }
+  .vid-fallback { margin-top: 12px; font-size: 15px; }
   .revs { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 22px; }
-  .rev { background: var(--surface-2); border: 1px solid var(--line); border-radius: 16px; padding: 26px 24px;
-    display: flex; flex-direction: column; }
-  .rev .stars { color: #ffc94a; font-size: 15px; letter-spacing: 2px; }
-  .rev p { margin-top: 13px; font-size: 16px; line-height: 1.65; color: #c3d6db; flex: 1; }
-  .rev cite { display: block; margin-top: 16px; font-size: 12px; font-style: normal; letter-spacing: .13em;
-    text-transform: uppercase; color: var(--muted); }
-  @media (max-width: 700px) { .revs { grid-template-columns: 1fr; } }
+  .rev { background: #fff; border: 1px solid #d7e2e6; border-radius: 16px; padding: 24px 22px; display: flex; flex-direction: column; }
+  .rev .stars { color: #c48a12; font-size: 15px; letter-spacing: 2px; }
+  .rev p { margin-top: 12px; font-size: 16.5px; line-height: 1.65; color: var(--letter); flex: 1; }
+  .rev cite { display: block; margin-top: 16px; font-size: 12px; font-style: normal; letter-spacing: .13em; text-transform: uppercase; color: #5b747c; }
 
-  /* Kit form, restyled for the dark page. Kit's own inline CSS was stripped;
-     these rules replace it entirely. 16px inputs stop iOS zooming on focus. */
+  .offer-lead { max-width: 760px; margin-top: 16px; font-size: 19px; line-height: 1.65; color: var(--mid); }
+  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 32px; }
+  .plan { background: var(--surface-2); border: 1px solid var(--line); border-radius: 18px; padding: 28px 26px; display: flex; flex-direction: column; }
+  .plan.featured { border-color: rgba(77,201,245,.55); box-shadow: 0 0 0 1px rgba(77,201,245,.18); }
+  .plan h3 { font-size: 30px; line-height: 1; color: #fff; }
+  .plan .amt { margin-top: 8px; font-family: 'Bebas Neue', sans-serif; font-size: 48px; line-height: 1; color: var(--accent); }
+  .plan .who { margin-top: 12px; font-size: 16.5px; line-height: 1.6; color: var(--mid); }
+  .plan ul { list-style: none; margin-top: 18px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .plan li { display: flex; gap: 10px; font-size: 16px; line-height: 1.55; color: #d5e4e8; }
+  .plan li .m { color: var(--accent); font-weight: 800; }
+  .plan .tag { margin-top: 18px; font-size: 16px; line-height: 1.55; font-weight: 700; color: #fff; }
+  .plan .btn { margin-top: 20px; width: 100%; }
+  .offer-note { margin-top: 24px; max-width: 760px; font-size: 16px; line-height: 1.65; color: var(--dim); }
+  .offer-note a { color: var(--accent); }
+
+  .cap-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 40px; align-items: center; }
+
+  .reg-card { margin-top: 28px; background: #fff; border: 1px solid #d5e1e5; border-radius: 20px; padding: 32px 28px; }
+  .facts { display: grid; gap: 10px; margin-top: 20px; }
+  .facts p { margin: 0; font-size: 17px; line-height: 1.55; color: var(--letter); }
+  .facts strong { color: var(--letter-strong); }
+  .contact-alt { margin-top: 22px; font-size: 17px; line-height: 1.65; color: var(--letter); }
+  .contact-alt a { color: #0b6f93; font-weight: 700; }
+  .req { margin-top: 14px; font-size: 14.5px; line-height: 1.6; color: #4d676f; }
+
   .tz-kit { max-width: 100%; margin-top: 24px; }
   .tz-kit [data-style="clean"] { padding: 0; width: 100%; }
-  .tz-kit .formkit-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .tz-kit .formkit-field:nth-child(1), .tz-kit .formkit-field:nth-child(2) { grid-column: 1 / -1; }
-  .tz-kit .formkit-input {
+  .tz-kit .formkit-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 12px; }
+  .tz-kit .formkit-field, .tz-kit .formkit-submit, .tz-kit .formkit-alert { grid-column: 1 / -1; }
+  .tz-kit label { display: block; margin-bottom: 6px; font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #355059; }
+  .tz-kit .formkit-input, .tz-kit select.formkit-input {
     width: 100%; background: #fff; color: #10242c; font-family: inherit; font-size: 16px;
-    padding: 15px 16px; border: 1px solid rgba(255,255,255,.18); border-radius: 10px; line-height: 1.3;
+    padding: 14px 16px; border: 1px solid #c5d4d9; border-radius: 10px; line-height: 1.3;
   }
   .tz-kit .formkit-input::placeholder { color: #64818a; }
-  .tz-kit .formkit-input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(77,201,245,.25); }
+  .tz-kit .formkit-input:focus, .tz-kit select.formkit-input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(77,201,245,.25); }
   .tz-kit .formkit-submit {
-    grid-column: 1 / -1; position: relative; border: 0; cursor: pointer; width: 100%;
+    position: relative; border: 0; cursor: pointer; width: 100%;
     background: var(--accent); border-radius: 10px; padding: 0; overflow: hidden; margin-top: 4px;
   }
+  .tz-kit .formkit-submit:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
   .tz-kit .formkit-submit span {
-    display: block; padding: 19px 28px; font-family: inherit; font-size: 17px; font-weight: 800;
-    letter-spacing: .05em; text-transform: uppercase; color: var(--ink); transition: background .2s;
+    display: block; padding: 18px 28px; font-family: inherit; font-size: 16px; font-weight: 800;
+    letter-spacing: .05em; text-transform: uppercase; color: var(--ink);
   }
   .tz-kit .formkit-submit:hover span { background: rgba(0,0,0,.09); }
-  .tz-kit .formkit-alert { grid-column: 1 / -1; list-style: none; margin: 0 0 14px; padding: 13px 16px;
+  .tz-kit .formkit-alert { list-style: none; margin: 0 0 8px; padding: 13px 16px;
     border-radius: 10px; font-size: 14.5px; background: #fde8e2; color: #b3310c; }
   .tz-kit .formkit-alert:empty { display: none; padding: 0; margin: 0; }
+  .tz-kit .formkit-alert-success { background: #e5f7ee; color: #0d6a3c; }
   .tz-kit .formkit-spinner { display: flex; position: absolute; inset: 0 0 auto 0; margin: auto;
     height: 0; width: 0; overflow: hidden; transition: all .3s; }
   .tz-kit .formkit-spinner > div { margin: auto; width: 12px; height: 12px; background: var(--ink);
@@ -206,15 +225,25 @@
   .tz-kit .formkit-submit[data-active] .formkit-spinner { height: 100%; width: 50px; }
   .tz-kit .formkit-submit[data-active] .formkit-spinner ~ span { opacity: 0; }
   @keyframes tzbounce { 0%,80%,100% { transform: scale(0); } 40% { transform: scale(1); } }
-  @media (max-width: 560px) { .tz-kit .formkit-fields { grid-template-columns: 1fr; } }
 
+  @media (min-width: 720px) {
+    .tz-kit .formkit-field.half { grid-column: auto; }
+  }
+  @media (max-width: 900px) {
+    .needs, .after-grid, .cap-grid, .plans, .session, .session:nth-child(even) { grid-template-columns: 1fr; }
+    .session:nth-child(even) .photo { order: 0; }
+    .session .txt, .session:nth-child(even) .txt { padding: 8px 22px 24px; }
+    .steps, .revs { grid-template-columns: 1fr; }
+  }
   @media (max-width: 720px) {
-    .wrap { padding: 0 22px; }
-    .lp-head { padding: 14px 22px; }
-    .lp-head .ph { display: none; }
-    .hero .in { padding: 46px 22px 40px; }
+    .wide, .letter, .hero .in, .proof-strip blockquote { padding-left: 24px; padding-right: 24px; }
+    .sec { padding: 52px 0; }
+    .hero .in { padding-top: 48px; padding-bottom: 44px; }
+    .hero h1 { max-width: none; }
+    .hero .sub, .letter p, .copy p { font-size: 18px; }
     .cta-row .btn { width: 100%; }
-    .days dt { width: auto; }
+    .tz-kit .formkit-fields { grid-template-columns: 1fr; }
+    .reg-card { padding: 24px 18px; }
   }
 </style>
 <style>
@@ -317,38 +346,14 @@
     "closes": "00:00"
   },
   "areaServed": [
-    {
-      "@type": "City",
-      "name": "Herriman"
-    },
-    {
-      "@type": "City",
-      "name": "South Jordan"
-    },
-    {
-      "@type": "City",
-      "name": "Riverton"
-    },
-    {
-      "@type": "City",
-      "name": "Bluffdale"
-    },
-    {
-      "@type": "City",
-      "name": "Draper"
-    },
-    {
-      "@type": "City",
-      "name": "Daybreak"
-    },
-    {
-      "@type": "City",
-      "name": "Sandy"
-    },
-    {
-      "@type": "City",
-      "name": "West Jordan"
-    }
+    { "@type": "City", "name": "Herriman" },
+    { "@type": "City", "name": "South Jordan" },
+    { "@type": "City", "name": "Riverton" },
+    { "@type": "City", "name": "Bluffdale" },
+    { "@type": "City", "name": "Draper" },
+    { "@type": "City", "name": "Daybreak" },
+    { "@type": "City", "name": "Sandy" },
+    { "@type": "City", "name": "West Jordan" }
   ],
   "hasMap": "https://maps.google.com/?cid=6350256215350330460",
   "sameAs": [
@@ -400,6 +405,7 @@
 <!--TZ-HEAD:END-->
 </head>
 <body>
+<a class="skip" href="#register">Skip to registration</a>
 <!--TZ-NAV:BEGIN-->
 <nav class="tz-nav" aria-label="Primary">
   <a class="tz-nav__brand" href="/" aria-label="Training Zone home">
@@ -446,83 +452,187 @@
 </script>
 <!--TZ-NAV:END-->
 
-
-
   <section class="hero">
-    <img src="/shot-camp/shot-camp-drake.webp" width="1284" height="845" alt="A player working on his shot with a coach at a Training Zone shot camp in Herriman, Utah" />
+    <img class="bg" src="/shot-camp/shot-camp-drake.webp" width="1284" height="845" alt="A player working on his shot with a coach at a Training Zone shot camp in Herriman, Utah" />
     <div class="scrim"></div>
     <div class="in">
-      <span class="eyebrow">Monthly 3-Day Shot Camp · Herriman, Utah · 12 Spots</span>
-      <h1>THREE NIGHTS<br><span class="accent">ON YOUR SHOT.</span></h1>
-      <p class="sub">Three focused evenings rebuilding the foundation of your shot with our shooting coach — then thirty days of coaching and gym access to make it stick.</p>
-      <p class="local">Minutes from Riverton, South Jordan, and Bluffdale</p>
-
-      <div class="keys">
-        <div><b>$497</b><span>Per player</span></div>
-        <div><b>3</b><span>Nights, 90 min each</span></div>
-        <div><b>7–12</b><span>Grades</span></div>
-        <div><b>12</b><span>Players only</span></div>
-      </div>
-
+      <span class="eyebrow">Training Zone 3-Day Shot Camp</span>
+      <h1>Most Players Know They Need to Work on Their Shot. <span class="accent">Very Few Actually Know What They Need to Work On.</span></h1>
+      <p class="sub">Discover what's holding your shot back, learn how to improve it, and leave with a personalized plan to become a more consistent, confident shooter.</p>
+      <p class="meta">Grades 7–12 | Limited to 10 Athletes | Herriman, Utah</p>
+      <p class="price">Starting at $497 per athlete.</p>
+      <p class="dates">Contact us for upcoming dates.</p>
       <div class="cta-row">
-        <a class="btn btn-primary btn-lg" href="#register">Claim a Spot</a>
-        <!-- TEMP-SMS-ROUTING: revert +18017351223 to +13857869324 once Podium transfer completes -->
-        <a class="btn btn-ghost btn-md" href="sms:+18017351223">Text a Question</a>
+        <a class="btn btn-primary btn-lg" href="#register">Check Camp Availability</a>
       </div>
-      <div class="cta-note" style="margin-top:14px">3-Day Shot Camps run monthly · Text us for upcoming dates · 5639 Mirabella Dr, Herriman</div>
     </div>
   </section>
 
-  <div class="wrap">
+  <section class="proof-strip" aria-label="Coach endorsement">
+    <blockquote>
+      <p>&ldquo;If you&rsquo;re looking for a Shooting Coach in Utah, Matt&rsquo;s your guy!&rdquo;</p>
+      <cite>&mdash; Mike Dunn</cite>
+    </blockquote>
+  </section>
 
-    <section class="sec">
-      <h2>WHAT WE DO EACH NIGHT OF BASKETBALL SHOOTING CAMP.</h2>
-      <p class="lead">Shooting is a lifelong build. Nobody becomes an elite shooter in three days — but three days is enough to put the right foundation under a player and hand them the plan to keep going.</p>
+  <section class="sec sec-gray">
+    <div class="letter copy">
+      <h2>Getting more shots up isn't always the answer.</h2>
+      <p>As basketball coaches, we tell players all the time that they need to get in the gym and get more shots up.</p>
+      <p>And they're not wrong to do it.</p>
+      <p>Repetition matters.</p>
+      <p>But imagine spending hours in the gym, putting up thousands of shots, only to reinforce the very habits that are holding your shot back.</p>
+      <p>That's a frustrating place to be.</p>
+      <p>You're working hard. You're putting in the time. You're doing everything you've been told you need to do.</p>
+      <p>You just don't know what needs to change.</p>
+      <p><strong>Sometimes the problem isn't how hard you're working. It's what you're working on.</strong></p>
+      <p>And that's one of the reasons I created the Training Zone Shot Camp.</p>
+    </div>
+  </section>
 
-      <dl class="days">
-        <div>
-          <dt>Night 1</dt>
-          <dd>The three pillars of shooting — balance, alignment and timing. We find where your shot actually is and what has to change.</dd>
+  <section class="sec sec-light">
+    <div class="wide">
+      <div class="needs">
+        <div class="copy">
+          <h2>Not every player needs to work on the same things.</h2>
+          <p>One player might struggle with their balance.</p>
+          <p>Another might have an issue with their alignment.</p>
+          <p>Another might struggle with the timing of their shot.</p>
+          <div class="callouts">
+            <div class="callout"><b>Balance</b></div>
+            <div class="callout"><b>Alignment</b></div>
+            <div class="callout"><b>Timing</b></div>
+          </div>
+          <p>All three players could be missing shots consistently, but for completely different reasons.</p>
+          <p>Giving all three players the same drills isn't necessarily going to solve their individual problems.</p>
+          <p>We need to understand why they're missing.</p>
+          <p>We need to understand what their shot is doing.</p>
+          <p>And then we need to give them something specific to work on.</p>
+          <p><strong>The better a player understands their own shot, the more purposeful their time in the gym can become.</strong></p>
         </div>
-        <div>
-          <dt>Night 2</dt>
-          <dd>Build on that foundation while working game reps, so the new mechanics hold up at speed.</dd>
-        </div>
-        <div>
-          <dt>Night 3</dt>
-          <dd>Catch and shoot threes, and how to extend range without breaking the mechanics you just built.</dd>
-        </div>
-      </dl>
-    </section>
-
-    <section class="sec">
-      <h2>WHAT EVERY PLAYER GETS.</h2>
-      <div class="gets">
-        <ul>
-          <li><span class="m">✓</span>Hands-on coaching from our shooting coach, with individual feedback all three nights</li>
-          <li><span class="m">✓</span>Film breakdown of their shot</li>
-          <li><span class="m">✓</span>A custom shooting program to keep building after camp</li>
-          <li><span class="m">✓</span><strong style="color:#fff">30 days of virtual coaching</strong> &mdash; send film any time and we'll break it down and keep coaching</li>
-          <li><span class="m">✓</span><strong style="color:#fff">30 days of gym access</strong> to put the work in</li>
-        </ul>
-        <p class="after">On the last night, players have the option to continue into our <a href="/programs/#player-dev">Player Dev Program</a> for ongoing coached reps, film breakdown, and 24/7 shooting access. Entirely optional, and nothing you need to decide now.</p>
+        <figure class="photo">
+          <img src="/academy/images/shot-program/shot-camp-coaching.webp" width="1200" height="800" loading="lazy" alt="A Training Zone coach talking with a player during a shooting session in Herriman, Utah" />
+        </figure>
       </div>
+    </div>
+  </section>
 
-      <blockquote>
-        <p>&ldquo;If you&rsquo;re looking for a Shooting Coach in Utah, Matt&rsquo;s your guy!&rdquo;</p>
-        <cite>&mdash; Mike Dunn</cite>
-      </blockquote>
-    </section>
+  <section class="sec sec-dark no-break">
+    <div class="letter copy">
+      <h2>Can you become a great shooter in three days?</h2>
+      <span class="no">No.</span>
+      <p>And I'm not going to pretend otherwise.</p>
+      <p>Becoming a great shooter takes time, patience, repetition, and deliberate work.</p>
+      <p>But here's what we can do in three days.</p>
+      <p>We can evaluate your shot.</p>
+      <p>We can identify some of the things that are holding you back.</p>
+      <p>We can teach you how to address those things.</p>
+      <p>And we can give you a personalized shooting development plan so that when you leave camp, you know what to work on, how to work on it, and why it matters.</p>
+      <p>That can change the way you approach shooting development for the rest of your basketball career.</p>
+    </div>
+  </section>
 
-    <section class="sec">
-      <h2>FROM PAST CAMPS.</h2>
-      <p class="lead">Players and parents on what the camp did for their shot.</p>
-      <div class="vid">
-        <iframe src="https://www.youtube-nocookie.com/embed/cvC9vJOhFvA" loading="lazy"
-          title="Oz Allan on the Training Zone Shot Camp"
-          allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <section class="sec sec-light">
+    <div class="wide copy">
+      <h2>Our approach to shooting development.</h2>
+      <div class="steps">
+        <article class="step">
+          <div class="n">Step 1</div>
+          <h3>Evaluate.</h3>
+          <p>We'll get to know your individual shot. We'll identify what you're doing well and where we believe you have opportunities to improve.</p>
+        </article>
+        <article class="step">
+          <div class="n">Step 2</div>
+          <h3>Correct.</h3>
+          <p>We'll help you understand the adjustments you need to make and teach you how to work on them.</p>
+        </article>
+        <article class="step">
+          <div class="n">Step 3</div>
+          <h3>Prescribe.</h3>
+          <p>We'll create a personalized shooting development plan with specific drills and areas of emphasis based on your individual needs.</p>
+        </article>
+        <article class="step">
+          <div class="n">Step 4</div>
+          <h3>Reinforce.</h3>
+          <p>You'll have 30 days of access to Training Zone to practice what you've learned and begin developing better shooting habits.</p>
+        </article>
       </div>
+    </div>
+  </section>
+
+  <section class="sec sec-gray">
+    <div class="wide copy">
+      <h2>Here's what we'll work on over three sessions.</h2>
+      <div class="sessions">
+        <article class="session">
+          <figure class="photo">
+            <img src="/academy/images/shot-program/training-detail.webp" width="900" height="1200" loading="lazy" alt="A coach working with an athlete on shooting form at Training Zone in Herriman, Utah" />
+          </figure>
+          <div class="txt">
+            <h3>Session 1 — Understand your shot.</h3>
+            <p>We'll explore three foundational components of shooting: balance, alignment, and timing.</p>
+            <p>We'll evaluate your mechanics, identify areas for improvement, and begin working on the adjustments that make sense for you.</p>
+          </div>
+        </article>
+        <article class="session">
+          <figure class="photo">
+            <img src="/academy/images/shot-program/training-floor.webp" width="1280" height="845" loading="lazy" alt="Athletes taking shots with a coach watching during a Training Zone camp session" />
+          </figure>
+          <div class="txt">
+            <h3>Session 2 — Build habits that translate to games.</h3>
+            <p>It's one thing to make shots in an empty gym.</p>
+            <p>It's another thing to make shots at game speed.</p>
+            <p>We'll continue developing your mechanics while incorporating game-like shooting repetitions.</p>
+          </div>
+        </article>
+        <article class="session">
+          <figure class="photo">
+            <img src="/academy/images/shot-program/shot-camp-jumper.webp" width="900" height="1200" loading="lazy" alt="A player shooting a jumper during a Training Zone shot camp in Herriman, Utah" />
+          </figure>
+          <div class="txt">
+            <h3>Session 3 — Develop your range.</h3>
+            <p>We'll work on catch-and-shoot threes and help you understand how to extend your range without sacrificing your shooting mechanics.</p>
+            <p>By the end of camp, our goal is for you to have a better understanding of your shot and a clear plan for continuing to improve it.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-light">
+    <div class="wide">
+      <div class="after-grid">
+        <div class="copy letter" style="padding:0;max-width:none">
+          <h2>What happens after camp is just as important as what happens during camp.</h2>
+          <p>One of the challenges with attending a basketball camp is figuring out what to do with everything you've learned once camp is over.</p>
+          <p>You might learn some great drills.</p>
+          <p>You might pick up some valuable information.</p>
+          <p>But then what?</p>
+          <p>When you finish our Shot Camp, you'll leave with a personalized shooting development plan.</p>
+          <p>You'll know which drills to work on, what areas of your shot to focus on, and what we're trying to accomplish with those drills.</p>
+          <p>You'll also receive 30 days of access to the Training Zone basketball facility, giving you a place to put in the work.</p>
+          <p><strong>And if you'd benefit from having a coach guide you through that process, we can help with that too.</strong></p>
+          <p>If you choose the Shooting Accelerator, I'll brief your shooting coach on your individual mechanics, the adjustments we've been working on, and the specific drills I want you to use.</p>
+          <p>You won't be starting over with a new coach.</p>
+          <p>You'll be continuing the work we've already started.</p>
+        </div>
+        <figure class="photo">
+          <img src="/blog/assets/shot-form.webp" width="1200" height="900" loading="lazy" alt="An athlete practicing shooting form in the Training Zone gym in Herriman, Utah" />
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-gray">
+    <div class="wide copy">
+      <h2>What players and parents are saying.</h2>
+      <div class="vid" id="oz-video">
+        <button class="vid-play" type="button" aria-label="Play Oz Allan on the Training Zone Shot Camp">
+          <img src="https://i.ytimg.com/vi/cvC9vJOhFvA/maxresdefault.jpg" width="1280" height="720" alt="Oz Allan speaking about the Training Zone Shot Camp" />
+          <span class="play" aria-hidden="true">▶</span>
+        </button>
+      </div>
+      <p class="vid-fallback"><a href="https://www.youtube.com/watch?v=cvC9vJOhFvA" target="_blank" rel="noopener">Watch Oz Allan on Shot Camp</a></p>
       <div class="revs">
         <div class="rev">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
@@ -535,43 +645,139 @@
           <cite>Training Zone parent</cite>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="sec" id="register">
-      <div class="reg">
-        <h2>CLAIM ONE OF THE 12.</h2>
-        <p>Tell us about your athlete and we'll confirm the spot and take payment. 3-Day Shot Camps run monthly &mdash; text us for upcoming dates.</p>
+  <section class="sec sec-dark" id="offer">
+    <div class="wide">
+      <h2>Choose your shooting development experience.</h2>
+      <p class="offer-lead">Both options begin with three focused, 90-minute shooting sessions in a small group of no more than 10 athletes.</p>
+      <p class="offer-lead">The difference is how you'd like to continue developing your shot after camp.</p>
+      <div class="plans">
+        <article class="plan">
+          <h3>3-Day Shot Camp — $497</h3>
+          <div class="amt">$497</div>
+          <p class="who">For athletes who want expert shooting instruction and are prepared to continue working independently.</p>
+          <p class="who">Here's what's included:</p>
+          <ul>
+            <li><span class="m">✓</span>Three 90-minute sessions with our shooting specialist.</li>
+            <li><span class="m">✓</span>Individual shooting evaluation and feedback.</li>
+            <li><span class="m">✓</span>Instruction focused on your specific shooting needs.</li>
+            <li><span class="m">✓</span>A personalized shooting development plan.</li>
+            <li><span class="m">✓</span>Recommended drills and areas of emphasis.</li>
+            <li><span class="m">✓</span>30 days of Training Zone gym access.</li>
+          </ul>
+          <p class="tag">Know what to work on. Know how to work on it. Have a place to put in the work.</p>
+          <a class="btn btn-primary btn-lg" href="#register" data-package="3-Day Shot Camp — $497">Choose Shot Camp — $497</a>
+        </article>
+        <article class="plan featured">
+          <h3>Shooting Accelerator — $747</h3>
+          <div class="amt">$747</div>
+          <p class="who">For athletes who want the Shot Camp experience, plus continued guidance as they work on their shot.</p>
+          <p class="who">Here's what's included:</p>
+          <ul>
+            <li><span class="m">✓</span>Everything in the 3-Day Shot Camp.</li>
+            <li><span class="m">✓</span>Two additional individual shooting sessions with a Training Zone coach.</li>
+            <li><span class="m">✓</span>Your coach receives specific instructions on your shooting mechanics, development priorities, and recommended drills.</li>
+            <li><span class="m">✓</span>Guided repetitions and feedback as you continue working on your shot.</li>
+          </ul>
+          <p class="tag">Take what you've learned at camp and continue developing it with a coach by your side.</p>
+          <a class="btn btn-primary btn-lg" href="#register" data-package="Shooting Accelerator — $747">Choose Shooting Accelerator — $747</a>
+        </article>
+      </div>
+      <p class="offer-note">Athletes who want to continue training beyond their initial 30 days can explore our ongoing <a href="/programs/#player-dev">Player Development Program</a> or individual shooting sessions. There is no ongoing commitment required to attend camp.</p>
+    </div>
+  </section>
 
-      <form action="https://app.kit.com/forms/9866441/subscriptions" class="seva-form formkit-form tz-kit" method="post" data-sv-form="9866441" data-uid="e77e242a44" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Got it — we'll call you to confirm the spot and take payment.&quot;,&quot;redirect_url&quot;:&quot;&quot;},&quot;analytics&quot;:{&quot;google&quot;:null,&quot;fathom&quot;:null,&quot;facebook&quot;:null,&quot;segment&quot;:null,&quot;pinterest&quot;:null,&quot;sparkloop&quot;:null,&quot;googletagmanager&quot;:null},&quot;powered_by&quot;:{&quot;show&quot;:false,&quot;url&quot;:&quot;&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false},&quot;return_visitor&quot;:{&quot;action&quot;:&quot;show&quot;,&quot;custom_content&quot;:&quot;&quot;}},&quot;version&quot;:&quot;5&quot;}">
-        <div data-style="clean">
-          <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
-          <div data-element="fields" data-stacked="true" class="seva-fields formkit-fields">
-            <div class="formkit-field"><input class="formkit-input" aria-label="Parent's name" name="fields[parents_name]" placeholder="Parent's name" type="text" autocomplete="name" required></div>
-            <div class="formkit-field"><input class="formkit-input" name="email_address" aria-label="Email address" placeholder="Email address" type="email" autocomplete="email" required></div>
-            <div class="formkit-field"><input class="formkit-input" aria-label="Phone number" name="fields[phone_number]" placeholder="Phone number" type="tel" autocomplete="tel" required></div>
-            <div class="formkit-field"><input class="formkit-input" aria-label="Athlete's name" name="fields[athlete_s_name]" placeholder="Athlete's name" type="text" required></div>
-            <div class="formkit-field"><input class="formkit-input" aria-label="Athlete's grade" name="fields[athlete_s_grade]" placeholder="Athlete's grade (7&ndash;12)" type="text" required></div>
-            <div class="formkit-field"><input class="formkit-input" aria-label="Best time to call" name="fields[best_time_to_call]" placeholder="Best time to call (optional)" type="text"></div>
-            <button data-element="submit" class="formkit-submit"><div class="formkit-spinner"><div></div><div></div><div></div></div><span>Claim My Spot</span></button>
+  <section class="sec sec-light">
+    <div class="wide">
+      <div class="cap-grid">
+        <figure class="photo">
+          <img src="/shot-camp/shot-camp-drake.webp" width="1284" height="845" loading="lazy" alt="A small group of athletes working with a coach at a Training Zone shot camp" />
+        </figure>
+        <div class="copy letter" style="padding:0;max-width:none">
+          <h2>Why we only accept 10 athletes per camp.</h2>
+          <p>We could make this camp bigger.</p>
+          <p>But the purpose of this camp isn't to see how many basketball players we can get into the gym.</p>
+          <p>It's to get to know each athlete's individual shot and give them meaningful instruction.</p>
+          <p>That requires time.</p>
+          <p>It requires attention.</p>
+          <p>And it requires an opportunity to work with each athlete.</p>
+          <p>That's why we limit each Shot Camp to 10 players.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-gray" id="register">
+    <div class="letter copy">
+      <h2>Imagine getting in the gym and knowing exactly what you need to work on.</h2>
+      <p>Not just putting up shots and hoping you get better.</p>
+      <p>Not constantly changing your mechanics when you have a bad shooting day.</p>
+      <p>But having a better understanding of your shot, a purpose behind your practice, and a plan to guide your development.</p>
+      <p>That's what we want you to take away from Shot Camp.</p>
+      <p>If you're serious about becoming a better shooter, we'd love to work with you.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary btn-lg" href="#register-form">Check Camp Availability</a>
+      </div>
+
+      <div class="reg-card" id="register-form">
+        <h2>Upcoming Shot Camp</h2>
+        <div class="facts">
+          <p><strong>Dates:</strong> Contact us for upcoming dates.</p>
+          <p><strong>Location:</strong> Training Zone — Herriman, Utah</p>
+          <p><strong>Who:</strong> Competitive basketball players in grades 7–12 with at least two years of competitive experience.</p>
+          <p><strong>Enrollment:</strong> Limited to 10 athletes.</p>
+        </div>
+        <p>Tell us a little about your athlete below, and we'll confirm availability and help you get registered.</p>
+
+        <form action="https://app.kit.com/forms/9866441/subscriptions" class="seva-form formkit-form tz-kit" method="post" data-sv-form="9866441" data-uid="e77e242a44" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Got it — we'll confirm availability and help you get registered.&quot;,&quot;redirect_url&quot;:&quot;&quot;},&quot;analytics&quot;:{&quot;google&quot;:null,&quot;fathom&quot;:null,&quot;facebook&quot;:null,&quot;segment&quot;:null,&quot;pinterest&quot;:null,&quot;sparkloop&quot;:null,&quot;googletagmanager&quot;:null},&quot;powered_by&quot;:{&quot;show&quot;:false,&quot;url&quot;:&quot;&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false},&quot;return_visitor&quot;:{&quot;action&quot;:&quot;show&quot;,&quot;custom_content&quot;:&quot;&quot;}},&quot;version&quot;:&quot;5&quot;}">
+          <div data-style="clean">
+            <ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul>
+            <div data-element="fields" data-stacked="true" class="seva-fields formkit-fields">
+              <div class="formkit-field">
+                <label for="parents_name">Parent's name</label>
+                <input class="formkit-input" id="parents_name" aria-label="Parent's name" name="fields[parents_name]" placeholder="Parent's name" type="text" autocomplete="name" required>
+              </div>
+              <div class="formkit-field">
+                <label for="email_address">Email address</label>
+                <input class="formkit-input" id="email_address" name="email_address" aria-label="Email address" placeholder="Email address" type="email" autocomplete="email" required>
+              </div>
+              <div class="formkit-field half">
+                <label for="phone_number">Phone number</label>
+                <input class="formkit-input" id="phone_number" aria-label="Phone number" name="fields[phone_number]" placeholder="Phone number" type="tel" autocomplete="tel" required>
+              </div>
+              <div class="formkit-field half">
+                <label for="athlete_s_name">Athlete's name</label>
+                <input class="formkit-input" id="athlete_s_name" aria-label="Athlete's name" name="fields[athlete_s_name]" placeholder="Athlete's name" type="text" required>
+              </div>
+              <div class="formkit-field half">
+                <label for="athlete_s_grade">Athlete's grade</label>
+                <input class="formkit-input" id="athlete_s_grade" aria-label="Athlete's grade" name="fields[athlete_s_grade]" placeholder="Athlete's grade (7–12)" type="text" required>
+              </div>
+              <div class="formkit-field half">
+                <label for="best_time_to_call">Best time to call (optional)</label>
+                <input class="formkit-input" id="best_time_to_call" aria-label="Best time to call" name="fields[best_time_to_call]" placeholder="Best time to call (optional)" type="text">
+              </div>
+              <div class="formkit-field">
+                <label for="preferred_package">Preferred package</label>
+                <select class="formkit-input" id="preferred_package" name="fields[preferred_package]" aria-label="Preferred package" required>
+                  <option value="">Select a package</option>
+                  <option value="3-Day Shot Camp — $497">3-Day Shot Camp — $497</option>
+                  <option value="Shooting Accelerator — $747">Shooting Accelerator — $747</option>
+                  <option value="Not sure yet — help me decide">Not sure yet — help me decide</option>
+                </select>
+              </div>
+              <button data-element="submit" class="formkit-submit" type="submit"><div class="formkit-spinner"><div></div><div></div><div></div></div><span>Check Camp Availability</span></button>
+            </div>
           </div>
-        </div>
-      </form>
+        </form>
 
-        <div class="cta-row">
-          <!-- TEMP-SMS-ROUTING: revert +18017351223 to +13857869324 once Podium transfer completes -->
-          <a class="btn btn-ghost btn-md" href="sms:+18017351223">Or text us</a>
-          <a class="btn btn-ghost btn-md" href="tel:+13857869324">Call 385-786-9324</a>
-        </div>
-        <p class="req">This camp is built for players with two or more years of competitive experience, grades 7&ndash;12. Newer to the game? Text us and we'll point you at the right program.</p>
+        <p class="contact-alt">Have questions about whether Shot Camp is the right fit for your athlete? Give us a call or send us a text. We'd be happy to help. Call <a href="tel:+13857869324">385-786-9324</a> or <!-- TEMP-SMS-ROUTING: revert +18017351223 to +13857869324 once Podium transfer completes --><a href="sms:+18017351223">send us a text</a>.</p>
+        <p class="req">This is an availability check, not a confirmed seat or payment. Staff will confirm availability and help you complete registration.</p>
       </div>
-
-      <div class="jr">
-        <h3>JR SHOT CAMP &mdash; COMING SOON</h3>
-        <p>We're announcing a Jr Shot Camp for younger players shortly. Want to know when it goes live? <!-- TEMP-SMS-ROUTING: revert +18017351223 to +13857869324 once Podium transfer completes --><a href="sms:+18017351223">Text Us</a> with &ldquo;Jr Camp&rdquo; and we'll let you know first.</p>
-      </div>
-    </section>
-
-  </div>
+    </div>
+  </section>
 
 <!--TZ-FOOTER:BEGIN-->
 <footer class="tz-foot">
@@ -650,5 +856,81 @@
 </footer>
 <!--TZ-FOOTER:END-->
 
+<script>
+(function(){
+  var PACKAGES = {
+    '3-Day Shot Camp — $497': '3-Day Shot Camp — $497',
+    'Shooting Accelerator — $747': 'Shooting Accelerator — $747'
+  };
+
+  function packageSelect(){
+    return document.getElementById('preferred_package') || document.querySelector('[name="fields[preferred_package]"]');
+  }
+
+  function ensurePackageField(){
+    var form = document.querySelector('form.tz-kit, form.formkit-form');
+    if(!form) return;
+    if(packageSelect()) return;
+    var fields = form.querySelector('.formkit-fields') || form;
+    var wrap = document.createElement('div');
+    wrap.className = 'formkit-field';
+    wrap.innerHTML = '<label for="preferred_package">Preferred package</label>' +
+      '<select class="formkit-input" id="preferred_package" name="fields[preferred_package]" aria-label="Preferred package" required>' +
+      '<option value="">Select a package</option>' +
+      '<option value="3-Day Shot Camp — $497">3-Day Shot Camp — $497</option>' +
+      '<option value="Shooting Accelerator — $747">Shooting Accelerator — $747</option>' +
+      '<option value="Not sure yet — help me decide">Not sure yet — help me decide</option>' +
+      '</select>';
+    var submit = fields.querySelector('.formkit-submit');
+    if(submit) fields.insertBefore(wrap, submit);
+    else fields.appendChild(wrap);
+  }
+
+  function setPackage(value){
+    ensurePackageField();
+    var sel = packageSelect();
+    if(sel && value) sel.value = value;
+  }
+
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('[data-package]');
+    if(!a) return;
+    setPackage(a.getAttribute('data-package'));
+  });
+
+  var play = document.querySelector('.vid-play');
+  if(play){
+    play.addEventListener('click', function(){
+      var box = document.getElementById('oz-video');
+      box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/cvC9vJOhFvA?autoplay=1" title="Oz Allan on the Training Zone Shot Camp" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+    });
+    var thumb = play.querySelector('img');
+    if(thumb){
+      thumb.addEventListener('error', function(){
+        if (thumb.src.indexOf('maxresdefault') !== -1) {
+          thumb.src = 'https://i.ytimg.com/vi/cvC9vJOhFvA/hqdefault.jpg';
+          return;
+        }
+        play.style.display = 'none';
+      });
+    }
+  }
+
+  var obs = new MutationObserver(function(){ ensurePackageField(); });
+  obs.observe(document.body, { childList: true, subtree: true });
+  ensurePackageField();
+
+  document.addEventListener('submit', function(e){
+    var form = e.target;
+    if(!form || !form.classList || !form.classList.contains('formkit-form')) return;
+    ensurePackageField();
+    var sel = packageSelect();
+    if(sel && !sel.value){
+      e.preventDefault();
+      sel.focus();
+    }
+  }, true);
+})();
+</script>
 </body>
 </html>
