@@ -67,6 +67,8 @@
   <link rel="icon" type="image/svg+xml" href="images/logos/TZ_Logomark_White.svg" />
   <link rel="stylesheet" href="css/styles.css" />
   <script src="https://f.convertkit.com/ckjs/ck.5.js" async></script>
+  <script>window.TZ_ACADEMY_PAGE_VARIANT = "control";</script>
+  <script src="/academy/js/academy-ab.js"></script>
 <style>
 /*TZ-FOOTER-CSS:BEGIN*/
 .tz-foot{--tzf:var(--accent,var(--gold,var(--orange,#4DC9F5)));
@@ -249,7 +251,7 @@
 }
 </script>
 </head>
-<body>
+<body data-academy-variant="control">
 <!--TZ-NAV:BEGIN-->
 <nav class="tz-nav" aria-label="Primary">
   <a class="tz-nav__brand" href="/" aria-label="Training Zone home">
@@ -318,7 +320,7 @@
           <h1 class="hero__title">TRAIN LIKE A <span class="hero__title-accent">PRO.</span><br />STILL BE A KID.</h1>
           <p class="hero__sub"><span class="hero__sub-hl">A new approach to train young athletes</span> — Daily individual coaching, film study, live read work, mental performance, strength training, all in one program, <span class="hero__sub-hl">AND... time to be a kid still.</span></p>
           <div class="hero__ctas">
-            <a href="#book-a-call" class="btn btn--primary">Book a Call</a>
+            <a href="#book-a-call" class="btn btn--primary" data-academy-cta="apply">Book a Call</a>
             <a href="#model" class="btn btn--secondary">How It Works</a>
           </div>
           <div class="hero__stats">
@@ -424,7 +426,7 @@
         </div>
       </div>
       <div class="hero__ctas model__ctas">
-        <a href="#book-a-call" class="btn btn--primary">Book a Call</a>
+        <a href="#book-a-call" class="btn btn--primary" data-academy-cta="apply">Book a Call</a>
         <a href="#who" class="btn btn--secondary">See if it's a fit</a>
       </div>
     </section>
@@ -516,7 +518,7 @@
         <p class="included-strip__body">Full gym access (5am–midnight, Mon–Sat) · Shot Lab access · All large-group trainings</p>
       </div>
       <div class="pricing__cta-jump">
-        <a href="#book-a-call" class="btn btn--primary">Book a Call</a>
+        <a href="#book-a-call" class="btn btn--primary" data-academy-cta="apply">Book a Call</a>
       </div>
     </section>
 
@@ -529,6 +531,7 @@
         class="tz-form tz-form--cta formkit-form"
         action="https://app.kit.com/forms/9451557/subscriptions"
         method="post"
+        data-academy-form="application"
         data-tz-form="phone-call"
         data-sv-form="9451557"
         data-uid="273d13f418"
