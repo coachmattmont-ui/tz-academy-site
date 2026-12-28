@@ -14,7 +14,7 @@
 (function () {
   "use strict";
 
-  var POSTHOG_KEY = ""; // e.g. "phc_xxxxxxxx"
+  var POSTHOG_KEY = "phc_wZ5vbNFWHejcXpJujYvQJ2WxWtoPDsV5QnuxpKkqtKmL"; // e.g. "phc_xxxxxxxx"
   var POSTHOG_HOST = "https://us.i.posthog.com";
   var FLAG_KEY = "academy-sales-page-test";
   var COOKIE = "tz_academy_variant";
