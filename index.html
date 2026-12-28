@@ -404,10 +404,12 @@
   }
   @media (max-width:720px){
     :root{--nav-h:64px}
-    .nav{height:64px;padding:0 var(--s4)}
+    .nav{height:64px;padding:0 var(--s4);gap:var(--s4)}
     .nav-links{display:none}
-    .nav-cta .btn{padding:10px 14px;font-size:12px}
-    .burger{display:flex}
+    .nav-right{gap:0;margin-left:auto}
+    .nav-cta{gap:0}
+    .nav-cta .btn{display:none}
+    .burger{display:flex;padding:8px 0 8px 8px}
     .wrap{padding:0 var(--s4)}
     .sec{padding:var(--s8) 0}
     .sec-head{margin-bottom:var(--s6)}
@@ -469,7 +471,7 @@
     <div class="nav-cta">
       <!-- TEMP-SMS-ROUTING: swap +18017351223 back to +13857869324 after Podium transfer -->
       <a class="nav-phone" href="sms:+18017351223">Call / Text 385-786-9324</a>
-      <a class="btn btn-primary btn-sm" href="#free-eval">Book Free Eval</a>
+      <a class="btn btn-primary btn-sm nav-eval" href="#free-eval">Book Free Eval</a>
       <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navPanel"><span></span><span></span><span></span></button>
     </div>
   </div>
