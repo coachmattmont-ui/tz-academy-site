@@ -25,10 +25,19 @@ Marketing site for the TZ Academy. Deployed via Cloudflare Pages at `trainingzon
 ## Local dev
 
 ```bash
-# Serve locally
+# Static preview (query overrides still work via academy-ab.js)
 python3 -m http.server 8080
-# Then open http://localhost:8080
+
+# Full A/B routing at /academy/ (Worker + static assets)
+npx wrangler dev
 ```
+
+Academy A/B test:
+- `/academy/` — canonical URL; Worker serves Variant A (`control`) or Variant B (`variant-b`)
+- `/academy/?variant=a` and `/academy/?variant=b` — instant overrides
+- `/academy/variant-b/` — direct preview of the redesigned page (`noindex`, canonical `/academy/`)
+- PostHog flag: `academy-sales-page-test` with variants `control` and `variant-b`
+- Paste the PostHog project key into `POSTHOG_KEY` in `academy/js/academy-ab.js`
 
 ## Editing content
 

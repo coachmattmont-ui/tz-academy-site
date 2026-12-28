@@ -1,12 +1,14 @@
-# Cloudflare Workers config — Static Assets only
+# Cloudflare Workers config — Static Assets + Academy A/B router
 # https://developers.cloudflare.com/workers/static-assets/
 
 name = "tz-academy-site"
+main = "src/worker.js"
 compatibility_date = "2026-05-01"
 
-# Serve everything in the repo root as static assets.
-# When we add server-side code later (Phase 3, Kit form proxy),
-# we'll add a `main` entrypoint here.
+# Serve the repo as static assets. The Worker runs first only for /academy
+# so it can return Variant A or Variant B at the canonical URL.
 [assets]
 directory = "./"
+binding = "ASSETS"
 not_found_handling = "404-page"
+run_worker_first = [ "/academy", "/academy/" ]
