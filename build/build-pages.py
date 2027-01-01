@@ -25,7 +25,7 @@ SPORTS = {
         "label": "Soccer",
         "url_path": "/soccer/",
         "out": "academy/soccer/index.html",
-        "asset_prefix": "../",
+        "asset_prefix": "/academy/",
         "title": "TZ Academy Soccer | Herriman, Utah",
         "description": "Hybrid-school soccer academy in Herriman, Utah. Led by former D1 player Nik Kizerian. 25 seats per cohort. Now enrolling.",
         "hero_eyebrow": "SOCCER ACADEMY",
@@ -49,7 +49,7 @@ SPORTS = {
         "label": "Volleyball",
         "url_path": "/volleyball/",
         "out": "academy/volleyball/index.html",
-        "asset_prefix": "../",
+        "asset_prefix": "/academy/",
         "title": "TZ Academy Volleyball | Herriman, Utah",
         "description": "Hybrid-school volleyball academy in Herriman, Utah. Led by former D1 player Jessica Finai. 25 seats per cohort. Now enrolling.",
         "hero_eyebrow": "VOLLEYBALL ACADEMY",
@@ -400,36 +400,24 @@ def build_page(sport_key, cfg):
     <!-- SCHEDULE & PRICING -->
     <section class="section section--elevated">
       <p class="eyebrow">Schedule &amp; pricing</p>
-      <h2 class="section__title">Two tiers. One model.</h2>
-      <p class="section__sub">Pick the one that fits your athlete.</p>
+      <h2 class="section__title">One tier. One model.</h2>
+      <p class="section__sub">$650/month for grades 7–12.</p>
       <div class="pricing">
         <article class="price-card">
-          <span class="price-card__badge">7–9th Grade</span>
-          <h3 class="price-card__name">Junior High</h3>
+          <span class="price-card__badge">Grades 7–12</span>
+          <h3 class="price-card__name">TZ Academy</h3>
           <div class="price-card__price">$650<span class="price-card__period">/mo</span></div>
-          <p class="price-card__desc">4 days/week. Cap of 25.</p>
+          <p class="price-card__desc">School-year enrollment. Cap of 25.</p>
           <ul class="price-card__features">
-            <li>Mon–Thurs, 8–10am</li>
-            <li>Full pillar curriculum</li>
-            <li>Hybrid school schedule</li>
-          </ul>
-        </article>
-        <article class="price-card">
-          <span class="price-card__badge">10–12th Grade</span>
-          <h3 class="price-card__name">High School</h3>
-          <div class="price-card__price">$950<span class="price-card__period">/mo</span></div>
-          <p class="price-card__desc">Small groups, custom plan.</p>
-          <ul class="price-card__features">
-            <li>Custom schedule around A/B day</li>
-            <li>1-on-1 training and small groups (3–6)</li>
-            <li>Dedicated HS coach</li>
-            <li>Monitored self-directed sessions</li>
+            <li>Junior high: Mon–Thurs, 8–10am</li>
+            <li>High school: custom schedule around A/B day</li>
+            <li>Full pillar curriculum and hybrid school schedule</li>
           </ul>
         </article>
       </div>
       <div class="included-strip">
         <p class="included-strip__heading">Included with every academy membership</p>
-        <p class="included-strip__body">Full gym access (5am–midnight, Mon–Sat) · Shot Lab access · All large-group trainings</p>
+        <p class="included-strip__body">Full gym access (5am–12am daily) · Shot Lab access · All large-group trainings</p>
       </div>
       <div class="pricing__cta-jump">
         <a href="#book-a-call" class="btn btn--primary">Book a Call</a>

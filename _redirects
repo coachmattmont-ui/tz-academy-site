@@ -5,18 +5,18 @@
 # retired private-training/, shot-program/, and free-session/ directories
 # must stay deleted.
 
-# Retired program pages -> /programs/
-/private-training /programs/ 301
-/private-training/ /programs/ 301
-/private-training/* /programs/ 301
-/shot-program /programs/#player-dev 301
-/shot-program/ /programs/#player-dev 301
-/shot-program/* /programs/#player-dev 301
+# Retired program pages -> canonical www programs URL (one hop, including non-www)
+/private-training https://www.trainingzoneutah.com/programs/ 301
+/private-training/ https://www.trainingzoneutah.com/programs/ 301
+/private-training/* https://www.trainingzoneutah.com/programs/ 301
+/shot-program https://www.trainingzoneutah.com/programs/#player-dev 301
+/shot-program/ https://www.trainingzoneutah.com/programs/#player-dev 301
+/shot-program/* https://www.trainingzoneutah.com/programs/#player-dev 301
 
-# Retired free evaluation page -> homepage text-to-book
-/free-session /#free-eval 301
-/free-session/ /#free-eval 301
-/free-session/* /#free-eval 301
+# Retired free evaluation page -> homepage free eval
+/free-session https://www.trainingzoneutah.com/#free-eval 301
+/free-session/ https://www.trainingzoneutah.com/#free-eval 301
+/free-session/* https://www.trainingzoneutah.com/#free-eval 301
 
 # Old academy-subdomain paths -> new /academy locations (fires on any host this worker serves)
 /soccer/* /academy/soccer/:splat 301

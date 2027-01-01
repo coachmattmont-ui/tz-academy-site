@@ -787,7 +787,7 @@ body[data-sport="volleyball"] .team-member__role { color: var(--volleyball); }
    ======================================================================== */
 .pricing {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 440px);
   gap: 16px;
 }
 .price-card {
