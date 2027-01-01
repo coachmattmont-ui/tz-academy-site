@@ -1394,7 +1394,10 @@ body[data-sport="volleyball"] .team-member__role { color: var(--volleyball); }
   .pricing {
     grid-template-columns: 1fr;
   }
-  .team {
+  .team,
+  .team[data-count="4"],
+  .team[data-count="3"],
+  .team[data-count="2"] {
     grid-template-columns: 1fr 1fr;
   }
   .utility-bar {
