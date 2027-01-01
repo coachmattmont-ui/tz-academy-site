@@ -195,7 +195,8 @@ body.post-camps{overflow-x:hidden}
 .post-camps .post-hero h1{
   max-width:16ch;
   margin:0 0 8px;
-  padding:0
+  padding:0;
+  text-wrap:balance
 }
 .post-camps .post-subhead{
   font-family:var(--cond);
@@ -207,7 +208,8 @@ body.post-camps{overflow-x:hidden}
   color:var(--fg-2);
   margin:0 0 16px;
   padding:0;
-  max-width:32ch
+  max-width:32ch;
+  text-wrap:balance
 }
 .post-camps .post-hero__in{padding:48px 24px 32px}
 .post-camps .crumb{margin-bottom:16px}
@@ -233,14 +235,16 @@ body.post-camps{overflow-x:hidden}
 .post-camps article h2{
   margin:48px 0 12px;
   padding:0;
-  scroll-margin-top:calc(var(--tz-nav-h,66px) + 16px)
+  scroll-margin-top:calc(var(--tz-nav-h,66px) + 16px);
+  text-wrap:balance
 }
 .post-camps article > h2:first-of-type{margin-top:32px}
 .post-camps article h3{
   margin:32px 0 8px;
   padding:0;
   padding-bottom:0;
-  scroll-margin-top:calc(var(--tz-nav-h,66px) + 16px)
+  scroll-margin-top:calc(var(--tz-nav-h,66px) + 16px);
+  text-wrap:balance
 }
 .post-camps article ul{
   margin:0 0 16px;
@@ -261,7 +265,8 @@ body.post-camps{overflow-x:hidden}
   margin:0 0 12px;
   padding:0;
   font-size:24px;
-  line-height:1.15
+  line-height:1.15;
+  text-wrap:balance
 }
 .post-camps .callout p{
   margin:0;
@@ -274,7 +279,8 @@ body.post-camps{overflow-x:hidden}
 }
 .post-camps .endcap h2{
   margin:0 0 8px;
-  padding:0
+  padding:0;
+  text-wrap:balance
 }
 .post-camps .endcap p{margin:0;line-height:1.65}
 .post-camps .cta-pair{margin-top:24px;gap:12px}
@@ -319,4 +325,13 @@ body.post-camps{overflow-x:hidden}
 @media (max-width:390px){
   .post-camps .post-hero__in,
   .post-camps .post-body{padding-left:24px;padding-right:24px}
+}
+
+/* Indoor courts local guide — same Apple HIG reading layout as the camps post. */
+.post-courts .post-hero h1{max-width:22ch}
+.post-courts .callout--lead{margin:0 0 32px}
+.post-courts article > h2:first-of-type{margin-top:32px}
+@media (max-width:620px){
+  .post-courts .post-hero h1{max-width:none}
+  .post-courts .callout--lead{margin:0 0 24px}
 }
