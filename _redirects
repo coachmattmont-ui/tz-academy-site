@@ -59,3 +59,13 @@
 /about-tz-academy /academy/ 301
 /tz-basketball-academy /academy/ 301
 /tz-academy /academy/ 301
+
+# Old pages still crawled by search engines
+/basketball-pricing /programs/ 301
+/basketball-pricing/ /programs/ 301
+/basketball-trainers /programs/#private-training 301
+/basketball-trainers/ /programs/#private-training 301
+/basketball-coaches /programs/#private-training 301
+/basketball-coaches/ /programs/#private-training 301
+/affiliates / 301
+/affiliates/ / 301
