@@ -5,10 +5,10 @@ name = "tz-academy-site"
 main = "src/worker.js"
 compatibility_date = "2026-05-01"
 
-# Serve the repo as static assets. The Worker runs first only for /academy
-# so it can return Variant A or Variant B at the canonical URL.
+# Serve the repo as static assets. The Worker runs first for HTML pages
+# to add Clarity and return Variant A or Variant B at the canonical Academy URL.
 [assets]
 directory = "./"
 binding = "ASSETS"
 not_found_handling = "404-page"
-run_worker_first = [ "/academy", "/academy/" ]
+run_worker_first = ["/*", "!/*.css", "!/*.js", "!/*.mjs", "!/*.webp", "!/*.jpg", "!/*.jpeg", "!/*.png", "!/*.gif", "!/*.svg", "!/*.ico", "!/*.woff", "!/*.woff2", "!/*.txt", "!/*.xml", "!/*.json", "!/*.mp4", "!/*.webm", "!/*.pdf", "!/academy/css/*", "!/academy/js/*", "!/academy/images/*", "!/academy/cohorts/*", "!/blog/assets/*"]
