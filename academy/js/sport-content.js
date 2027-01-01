@@ -278,7 +278,7 @@
       const imageMarkup = hasImage
         ? (
             '<div class="pillar__photo">' +
-              '<img src="/images/pillars/' + p.image + '" alt="' + escapeHtml(p.title) + '" loading="lazy" />' +
+              '<img src="/academy/images/pillars/' + p.image + '" alt="' + escapeHtml(p.title) + '" loading="lazy" />' +
             '</div>'
           )
         : '';
@@ -314,7 +314,7 @@
     if (section) section.style.display = '';
     grid.setAttribute('data-count', String(data.team.length));
     grid.innerHTML = data.team.map(function (m) {
-      const imgSrc = '/images/coaches/' + m.image;
+      const imgSrc = '/academy/images/coaches/' + m.image;
       return (
         '<article class="team-member">' +
           '<div class="team-member__photo">' +
