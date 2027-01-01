@@ -31,6 +31,10 @@ Header, footer, and the ticker are duplicated in both files. If the site has a t
 - `nav.cats`
 - `footer.site-foot`
 
+## Google Analytics
+
+Every page includes the GA4 Google tag (G-DH9K6E3LTQ) and /analytics.js directly after the charset in the head. Copy an existing page for new posts so both remain in the HTML.
+
 ## Current content state
 
 **Live:** "What is the Academy?" — this is a working sample. Client will supply the real Academy article; replace the body copy inside `<article>` and keep the block structure.
